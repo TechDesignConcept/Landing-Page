@@ -1,7 +1,7 @@
 # Site settings
 title: Tech Design Concept
 email: info@techdesignconcept.com
-description: Your Trusted Partner for Expert Azure and Cloud Consulting Services
+description: Azure and cloud consulting for Australian enterprise and government
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://techdesignconcept.com" # the base hostname & protocol for your site (no trailing slash)
 locale: en_AU

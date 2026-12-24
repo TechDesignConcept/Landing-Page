@@ -104,7 +104,7 @@ Cost-aware DevOps practices embed efficiency directly into your application life
 
 Cost optimisation in Azure is an ongoing process that requires visibility, governance, and regular assessment. By implementing these seven practical strategies, you can significantly reduce your Azure spend while maintaining the performance, security, and reliability your applications require.
 
-At Tech Design Concept, we help organisations optimise their Azure environments for both cost and performance. Our cloud economics assessments typically identify 25-40% in potential savings for most organisations. [Contact us](/contact/) to learn how we can help you optimise your Azure costs.
+At Tech Design Concept, we help organisations optimise their Azure environments for both cost and performance. Our principal's record: 30 to 50% cloud savings identified for clients. [Contact us](/contact/) to learn how we can help you optimise your Azure costs.
 
 ---
 
