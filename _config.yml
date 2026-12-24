@@ -65,6 +65,8 @@ defaults:
       path: ""
     values:
       layout: default
+      # The share image (og:image, twitter:image) of a page that sets no image of its own.
+      image: /assets/imgs/og-default.png
   - scope:
       path: "_posts"
     values:
