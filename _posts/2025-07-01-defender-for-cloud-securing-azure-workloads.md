@@ -13,7 +13,7 @@ Security in the cloud is a shared responsibility, and Microsoft Defender for Clo
 
 ## What Defender for Cloud Provides
 
-Defender for Cloud offers two core capabilities:
+Defender for Cloud has three core components. This post covers two of them; the third, DevSecOps, manages code-level security.
 
 ### Cloud Security Posture Management (CSPM)
 - Security recommendations based on best practices
@@ -104,18 +104,18 @@ Reduce attack surface by closing management ports until needed:
 - Integration with Azure Bastion
 
 ### Application Control
-Defender for Cloud's adaptive application controls were scheduled for deprecation in August 2024 and are no longer in the Defender for Servers feature list. To control which applications run on Windows Server VMs, use App Control for Business (previously called Windows Defender Application Control).
+Defender for Cloud's adaptive application controls were set for deprecation in August 2024. To control which applications run on Windows Server VMs, use App Control for Business (previously called Windows Defender Application Control).
 
 ### File Integrity Monitoring
 Track changes to critical system files:
 - Detect unauthorised modifications
 - Monitor configuration files
 - Track registry changes (Windows)
-- Integration with Change Tracking
+- Uses the Defender for Endpoint agent and agentless scanning (Defender for Servers Plan 2)
 
 ### Vulnerability Assessment
 Identify and remediate vulnerabilities:
-- Built-in Qualys scanner for VMs
+- Microsoft Defender Vulnerability Management scanning for VMs
 - Container image scanning
 - SQL vulnerability assessments
 - Prioritised remediation guidance
