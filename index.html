@@ -109,11 +109,14 @@ description: Tech Design Concept - Azure & cloud consulting, engineered by speci
         <article class="card card-case-study reveal">
             <div>
                 <div class="meta-row">
-                    <span class="tag">{{ featured.industry }}</span>
-                    <span class="tag">{{ featured.duration }}</span>
+                    {% if featured.industry %}<span class="tag">{{ featured.industry }}</span>{% endif %}
+                    {% if featured.year %}<span class="tag">{{ featured.year }}</span>{% endif %}
+                    {% if featured.role %}<span class="tag">{{ featured.role }}</span>{% endif %}
+                    {% if featured.duration %}<span class="tag">{{ featured.duration }}</span>{% endif %}
                     {% for s in featured.services %}<span class="tag">{{ s }}</span>{% endfor %}
                 </div>
                 <h3>{{ featured.title }}</h3>
+                {% unless featured.contracted == "company" %}<p style="color:var(--text-2);font-family:var(--font-mono);font-size:0.8125rem">Led by our principal before founding Tech Design Concept, while consulting with an Australian technology consultancy.</p>{% endunless %}
                 <p>{{ featured.summary }}</p>
                 <a href="{{ featured.url }}" class="btn-ghost">Read the case study <i class="fas fa-arrow-right"
                         aria-hidden="true"></i></a>
