@@ -209,9 +209,10 @@ type tagType = {
 ### Address Diagnostic Codes
 
 Pay attention to BCP warnings:
-- **BCP036/BCP037** - May indicate incorrect property names
-- **BCP081** - Suggests using newer API versions
-- **BCP035** - Type mismatches requiring correction
+- **BCP036** - A property value has the wrong data type
+- **BCP037** - A property isn't defined in the resource type
+- **BCP081** - Bicep can't find the resource type or API version, so it can't validate the properties before deployment
+- **BCP035** - A required property is missing from the resource definition
 
 ### Use Bicep Linter Configuration
 

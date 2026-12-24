@@ -42,8 +42,8 @@ A well-designed network architecture can prevent lateral movement in case of a b
 You can't protect what you can't see. Comprehensive monitoring is essential for detecting and responding to security incidents.
 
 ### Key recommendations:
-- **Enable Azure Security Center** for unified security management and threat protection
-- **Configure Azure Sentinel** for advanced security information and event management
+- **Enable Microsoft Defender for Cloud** for unified security management and threat protection
+- **Configure Microsoft Sentinel** for advanced security information and event management
 - **Set up Activity Logs** to track operations on your Azure resources
 - **Implement Azure Monitor** for performance and diagnostic data
 - **Establish automated alerting** for suspicious activities
@@ -58,7 +58,7 @@ Data protection should be a top priority in your security strategy.
 - **Encrypt data at rest** using Azure Storage Service Encryption
 - **Encrypt data in transit** using TLS/SSL protocols
 - **Implement Azure Key Vault** for secure key management
-- **Use Azure Information Protection** for sensitive data classification
+- **Use Microsoft Purview Information Protection** for sensitive data classification
 - **Regularly backup critical data** and test restoration procedures
 
 Encryption ensures that even if unauthorised access occurs, the data remains protected and unreadable without the proper decryption keys.

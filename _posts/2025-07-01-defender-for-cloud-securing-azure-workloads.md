@@ -25,7 +25,6 @@ Defender for Cloud offers two core capabilities:
 - Threat detection for Azure resources
 - Vulnerability assessments
 - Just-in-time VM access
-- Adaptive application controls
 
 ## Understanding Secure Score
 
@@ -104,12 +103,8 @@ Reduce attack surface by closing management ports until needed:
 - Audit trail of all access requests
 - Integration with Azure Bastion
 
-### Adaptive Application Controls
-Whitelist applications that can run on VMs:
-- Machine learning identifies normal patterns
-- Alerts on unexpected executables
-- Helps prevent malware execution
-- Supports both Windows and Linux
+### Application Control
+Defender for Cloud's adaptive application controls were scheduled for deprecation in August 2024 and are no longer in the Defender for Servers feature list. To control which applications run on Windows Server VMs, use App Control for Business (previously called Windows Defender Application Control).
 
 ### File Integrity Monitoring
 Track changes to critical system files:

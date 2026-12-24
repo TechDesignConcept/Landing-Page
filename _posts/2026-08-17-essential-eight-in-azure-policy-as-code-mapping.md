@@ -2,6 +2,7 @@
 layout: post
 title: "Essential Eight in Azure: A Policy-as-Code Mapping"
 date: 2026-08-17
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/azure-policy-governance.png"
 excerpt: "The Essential Eight was written for endpoints, not cloud platforms. An honest mapping of each mitigation strategy to Azure-native controls, expressed as policy-as-code rather than compliance theatre."
@@ -14,17 +15,17 @@ What a cloud platform team can legitimately do is map the intent of each mitigat
 
 ## The eight, translated
 
-**1. Application control.** On the platform, the analogue is controlling what runs: Defender for Cloud adaptive application controls for IaaS, and policy denying unapproved compute SKUs and extensions. For PaaS-heavy estates, the control shifts to deployment gates: only pipeline-deployed, reviewed artefacts reach production.
+**1. Application control.** On the platform, the analogue is controlling what runs: App Control for Business on Windows Server VMs, and policy denying unapproved compute SKUs and extensions. For PaaS-heavy estates, the control shifts to deployment gates: only pipeline-deployed, reviewed artefacts reach production.
 
-**2. Patch applications.** Azure-side, this is Defender vulnerability assessment wired into the operating rhythm, update management for IaaS, and, more structurally, the platform habit that beats patching: rebuild from code instead of nursing pets. Image currency enforced by policy, stale-image deployments denied.
+**2. Patch applications.** Azure-side, this is Defender vulnerability assessment wired into the operating rhythm, Azure Update Manager for IaaS, and, more structurally, the platform habit that beats patching: rebuild from code instead of nursing pets. Image currency enforced by policy, stale-image deployments denied.
 
 **3. Configure Microsoft Office macro settings.** Genuinely an M365 and Intune control, and pretending otherwise is the kind of mapping dishonesty this post exists to avoid. The platform contribution is making sure the policy exists as managed configuration, not tenant folklore.
 
 **4. User application hardening.** Mostly endpoint again, with a real platform edge: hardening exposed application surfaces. Policy denying public network access on PaaS services, enforcing TLS minimums, and requiring WAF on internet-facing entry points.
 
-**5. Restrict administrative privileges.** The strategy where Azure work carries the most weight. PIM for all privileged roles with approval on the highest tiers, deny-by-policy on classic administrators, no standing Owner assignments, break-glass accounts monitored by Sentinel analytics rules, and conditional access as code. If you implement one strategy properly this quarter, make it this one.
+**5. Restrict administrative privileges.** The strategy where Azure work carries the most weight. PIM for all privileged roles with approval on the highest tiers, no standing Owner assignments (including any Azure created when it retired the classic administrator roles), break-glass accounts monitored by Sentinel analytics rules, and conditional access as code. If you implement one strategy properly this quarter, make it this one.
 
-**6. Patch operating systems.** As per applications: update management, vulnerability findings with owner and deadline, and image pipelines that make "rebuild" cheaper than "remediate in place".
+**6. Patch operating systems.** As per applications: Azure Update Manager, vulnerability findings with owner and deadline, and image pipelines that make "rebuild" cheaper than "remediate in place".
 
 **7. Multi-factor authentication.** Conditional access policies requiring phishing-resistant MFA for privileged roles and MFA everywhere else, deployed as configuration with version history. The policy-as-code angle matters because conditional access drift is invisible until an incident review finds the exclusion someone added in a hurry.
 
