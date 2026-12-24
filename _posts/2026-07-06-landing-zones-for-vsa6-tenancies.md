@@ -8,8 +8,6 @@ excerpt: "A five-year commitment to Azure deserves a foundation built once, prop
 tags: [azure, landing-zones, vsa6, government, caf, bicep]
 ---
 
-# Landing Zones for VSA6 Tenancies: An Architecture Guide
-
 The [previous post](/blog/what-vsa6-means-for-aps-azure-delivery/) covered what VSA6 changes strategically for APS platform teams. This one is the practitioner's view: what the Azure foundation should actually look like for an agency that now has a five-year commitment to the stack, and where the standard Cloud Adoption Framework guidance needs agency-specific interpretation.
 
 None of this is exotic. It is the Cloud Adoption Framework applied with discipline, expressed as Bicep, and shaped by the realities of Commonwealth funding structures, the ISM, and the Essential Eight.

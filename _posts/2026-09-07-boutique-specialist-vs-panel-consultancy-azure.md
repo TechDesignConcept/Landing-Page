@@ -8,8 +8,6 @@ excerpt: "An honest decision framework for buying Azure delivery: when a panel i
 tags: [azure, consulting, procurement, strategy]
 ---
 
-# Boutique Specialist vs Panel Consultancy: Choosing Azure Delivery Help
-
 We are a boutique, so read this with that declared. The purpose here is not to argue that boutiques are always the answer; they are not, and the framework below says so explicitly. The purpose is to give you the decision logic that procurement processes tend to skip, because "who is on the panel" and "who is right for this work" are different questions.
 
 ## The three buying options, honestly

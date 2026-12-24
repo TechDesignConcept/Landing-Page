@@ -8,8 +8,6 @@ excerpt: "VSA6 commenced on 1 July 2026 and locks the Australian Public Service 
 tags: [azure, vsa6, government, governance, landing-zones]
 ---
 
-# What VSA6 Means for APS Azure Delivery
-
 On 1 July 2026, VSA6 commenced: the sixth iteration of the Commonwealth's whole-of-government volume sourcing arrangement with Microsoft, signed by the Digital Transformation Agency on behalf of all non-corporate Commonwealth entities. It is a five-year agreement covering Microsoft 365, Azure, Dynamics 365, Copilot, and Microsoft's security and identity services ([DTA announcement](https://www.dta.gov.au/articles/dta-signs-new-5-year-agreement-microsoft-delivering-value-and-innovation-australian-government)).
 
 Most of the commentary so far has been about licensing and price caps. That matters, but if you run a platform team inside an agency, the licensing story is not the interesting part. The interesting part is what a five-year commitment to the stack does to your delivery priorities.

@@ -9,8 +9,6 @@ excerpt: "Learn how to use Azure Policy effectively to enforce compliance, preve
 tags: [azure, governance, policy, compliance, security]
 ---
 
-# Azure Policy: Implementing Governance at Scale
-
 As Azure environments grow, maintaining consistent governance becomes increasingly challenging. Azure Policy provides the mechanism to enforce organisational standards and assess compliance at scale -but only if implemented correctly.
 
 ## Understanding Azure Policy

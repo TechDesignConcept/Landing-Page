@@ -8,8 +8,6 @@ excerpt: "The Essential Eight was written for endpoints, not cloud platforms. An
 tags: [azure, essential-eight, governance, policy, security, bicep]
 ---
 
-# Essential Eight in Azure: A Policy-as-Code Mapping
-
 Let's start with the honesty that makes the rest of this post useful: the Essential Eight is an endpoint-centric framework. It was designed by the ACSC to harden workstations and servers against commodity intrusion, and its maturity model reads that way. Anyone selling you "Essential Eight compliance for Azure" as a checkbox product is selling translation errors.
 
 What a cloud platform team can legitimately do is map the intent of each mitigation strategy onto the Azure estate, implement that intent as code, and be precise about which controls live where. That precision is exactly what an assessor respects and what an auditor can verify. Here is the mapping we use, strategy by strategy.
