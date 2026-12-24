@@ -28,7 +28,7 @@ jobs:
           for f in _site/.htaccess _site/assets/files/signature-personal.html _site/assets/files/signature-work.html; do
             if [ -e "$f" ]; then echo "$f should not be published."; exit 1; fi
           done
-          if grep -R -l 'A\$145,000' _site --include='*.html' --include='*.js'; then
+          if grep -R -l -F -e 'TDC engagement (Tier 2)' -e 'tdcFee' _site --include='*.html' --include='*.js'; then
             echo "Unconfirmed Modern AI Enablement pricing is in the built site."
             exit 1
           fi
