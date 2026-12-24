@@ -1554,6 +1554,67 @@ body::before {
     margin: 0 auto var(--space-7);
 }
 
+/* ── Post and case study content ────────────────────────────── */
+/* Neighbouring margins collapse, so the larger of two is the gap. */
+.post-content h2 {
+    margin: var(--space-8) 0 var(--space-5);
+}
+
+.post-content h3 {
+    margin: var(--space-7) 0 var(--space-3);
+}
+
+.post-content p,
+.post-content ul,
+.post-content ol {
+    margin-top: var(--space-5);
+    margin-bottom: var(--space-5);
+}
+
+.post-content h3 + p,
+.post-content h3 + ul,
+.post-content h3 + ol {
+    margin-top: 0;
+}
+
+.post-content li {
+    margin-bottom: var(--space-2);
+}
+
+.post-content > :first-child {
+    margin-top: 0;
+}
+
+.post-content table {
+    width: 100%;
+    margin: var(--space-6) 0;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+}
+
+.post-content th,
+.post-content td {
+    padding: var(--space-3);
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.post-content th {
+    border-bottom-color: var(--border-strong);
+    color: var(--text-1);
+    font-weight: 500;
+}
+
+/* Markdown gives a table no wrapper, so on a phone the table itself scrolls. */
+@media (max-width: 768px) {
+    .post-content table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
 /* ── Reduced motion ─────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
     .topology {
