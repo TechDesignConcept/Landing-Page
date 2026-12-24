@@ -48,7 +48,7 @@ This is the productivity half of our [Modern AI Enablement](/offers/modern-ai-en
 
 ## Where to next
 
-- **The offer:** [Modern AI Enablement](/offers/modern-ai-enablement/), a governed AI platform on Azure in 90 days.
+- **The offer:** [Modern AI Enablement](/offers/modern-ai-enablement/), a governed AI platform on Azure in 90 days, with M365 Copilot readiness.
 - **The proof:** [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).
 - **Related:** [Essential Eight in Azure: a policy-as-code mapping](/blog/essential-eight-in-azure-policy-as-code-mapping/).
 

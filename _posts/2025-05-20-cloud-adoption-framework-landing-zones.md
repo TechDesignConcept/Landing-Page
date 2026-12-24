@@ -2,7 +2,7 @@
 layout: post
 title: "Azure Landing Zones: Your Foundation for Enterprise Cloud Adoption"
 date: 2025-05-20
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/azure-landing-zones.png"
 excerpt: "Understand how Azure Landing Zones from the Cloud Adoption Framework provide a scalable, secure foundation for enterprise workloads."
@@ -116,9 +116,7 @@ The `avm/ptn/lz/sub-vending` module makes this straightforward to implement with
 
 Azure Landing Zones provide the foundation that every enterprise Azure deployment needs. By investing time in proper foundations, you'll avoid costly rework and ensure your cloud environment can scale securely and efficiently.
 
-At Tech Design Concept, we help organisations design and implement Landing Zones tailored to their specific requirements. Whether you're starting fresh or looking to improve an existing deployment, [contact us](/contact/) to discuss your cloud foundation strategy.
-
----
+At Tech Design Concept, we help organisations design and implement Landing Zones tailored to their specific requirements.
 
 ## Where to next
 

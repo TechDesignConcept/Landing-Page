@@ -2,7 +2,7 @@
 layout: post
 title: "5 Best Practices for Securing Your Azure Environment"
 date: 2025-04-15
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/a55cd087-202e-482d-a8dd-2e5c4cd13b79.jpg"
 excerpt: "Learn the essential security practices to protect your Azure cloud environment from evolving threats."
@@ -80,9 +80,7 @@ By integrating security into your DevOps practices, you can address security con
 
 Securing your Azure environment requires a comprehensive approach that addresses identity, network, monitoring, data protection, and DevOps practices. By implementing these five best practices, you can significantly enhance the security posture of your Azure environment and protect your organisation's critical assets from evolving threats.
 
-At Tech Design Concept, we specialise in helping organisations implement robust security practices in their Azure environments. If you need assistance with securing your cloud infrastructure, [contact us](/contact/) to learn how we can help.
-
----
+At Tech Design Concept, we specialise in helping organisations implement robust security practices in their Azure environments.
 
 ## Where to next
 

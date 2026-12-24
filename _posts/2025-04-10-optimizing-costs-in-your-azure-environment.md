@@ -2,7 +2,7 @@
 layout: post
 title: "Optimising Costs in Your Azure Environment: 7 Practical Tips"
 date: 2025-04-10
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/495292b3-8c8f-42af-a3b7-7e219413277c.jpg"
 excerpt: "Discover proven strategies to optimise your Azure cloud costs without compromising performance or security."
@@ -104,9 +104,7 @@ Cost-aware DevOps practices embed efficiency directly into your application life
 
 Cost optimisation in Azure is an ongoing process that requires visibility, governance, and regular assessment. By implementing these seven practical strategies, you can significantly reduce your Azure spend while maintaining the performance, security, and reliability your applications require.
 
-At Tech Design Concept, we help organisations optimise their Azure environments for both cost and performance. Our principal's record: 30 to 50% cloud savings identified for clients. [Contact us](/contact/) to learn how we can help you optimise your Azure costs.
-
----
+At Tech Design Concept, we help organisations optimise their Azure environments for both cost and performance. Our principal's record: 30 to 50% cloud savings identified for clients.
 
 ## Where to next
 

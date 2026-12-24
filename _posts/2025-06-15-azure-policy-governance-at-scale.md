@@ -2,7 +2,7 @@
 layout: post
 title: "Azure Policy: Implementing Governance at Scale"
 date: 2025-06-15
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/azure-policy-governance.png"
 excerpt: "Learn how to use Azure Policy effectively to enforce compliance, prevent misconfigurations, and maintain governance across your Azure estate."
@@ -151,9 +151,7 @@ module policyAssignment 'br/public:avm/ptn/authorization/policy-assignment:0.5.3
 
 Azure Policy is essential for maintaining governance as your Azure environment scales. By starting with audit mode, leveraging built-in policies, and managing policies as code, you can implement effective governance without impeding development velocity.
 
-At Tech Design Concept, we help organisations design and implement Azure governance frameworks that balance control with agility. [Contact us](/contact/) to discuss your governance requirements.
-
----
+At Tech Design Concept, we help organisations design and implement Azure governance frameworks that balance control with agility.
 
 ## Where to next
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Microsoft Defender for Cloud: Securing Your Azure Workloads"
 date: 2025-07-01
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/defender-for-cloud.png"
 excerpt: "Explore how Microsoft Defender for Cloud provides comprehensive security posture management and threat protection for your Azure environment."
@@ -159,9 +159,7 @@ Automate remediation of security recommendations.
 
 Microsoft Defender for Cloud is essential for any organisation serious about Azure security. By leveraging its CSPM and CWP capabilities, you can maintain visibility into your security posture and protect workloads from evolving threats.
 
-At Tech Design Concept, we help organisations implement comprehensive security strategies using Defender for Cloud and other Azure security services. [Contact us](/contact/) to discuss your security requirements.
-
----
+At Tech Design Concept, we help organisations implement comprehensive security strategies using Defender for Cloud and other Azure security services.
 
 ## Where to next
 
