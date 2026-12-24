@@ -4,6 +4,9 @@ email: info@techdesignconcept.com
 description: Cloud and cyber consulting for Australian enterprise and government
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://techdesignconcept.com" # the base hostname & protocol for your site (no trailing slash)
+# Full https:// address of the Microsoft Bookings page that the fit call buttons open.
+# While this is empty, the buttons go to /contact/.
+booking_url: ""
 locale: en_AU
 
 # Build settings

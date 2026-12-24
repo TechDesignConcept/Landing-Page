@@ -28,7 +28,7 @@ faqs:
         <h1>Your Azure foundation,<br>production-ready in 3 weeks.</h1>
         <p class="lede">A fixed-price Azure Landing Zone built by the principal who wrote a water utility's Azure landing zone architecture and led the team that took it into production. A$55,000 - not a six-month engagement.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book a 30-minute fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book a 30-minute fit call</a>
             <a href="/assets/files/alz-readiness-checklist.pdf" class="btn btn-secondary btn-lg">Download the readiness checklist</a>
         </div>
     </div>
@@ -231,7 +231,7 @@ faqs:
         <h2>Ready to have an Azure foundation that works?</h2>
         <p class="lede">Book a 30-minute fit call. We'll confirm scope and, if it's a good fit, you'll have a signed SOW within 48 hours.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book the fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book the fit call</a>
             <a href="/offers/fractional-governance-lead/" class="btn btn-secondary btn-lg">See the retainer option</a>
         </div>
     </div>

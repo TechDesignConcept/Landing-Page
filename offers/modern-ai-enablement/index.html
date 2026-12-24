@@ -27,7 +27,7 @@ faqs:
         <h1>AI pilots everywhere,<br>production nowhere? Fixed.</h1>
         <p class="lede">A governed, production-grade AI platform on Azure in 90 days: AI Foundry as the single governance surface, engineers on GitHub Copilot and Claude Code with measured baselines, and an Essential Eight-aligned story your CISO can sign.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book a 30-minute fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book a 30-minute fit call</a>
             <a href="/rate-card/" class="btn btn-secondary btn-lg">See the rate card</a>
         </div>
     </div>
@@ -175,7 +175,7 @@ faqs:
         <h2>Ready to get AI out of pilot purgatory?</h2>
         <p class="lede">Book a 30-minute fit call. We'll map where you are, which tier fits, and what 90 days from now should look like. If this isn't the right engagement, we'll say so.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book the fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book the fit call</a>
             <a href="/offers/secure-landing-zone/" class="btn btn-secondary btn-lg">Need the Azure foundation first?</a>
         </div>
     </div>

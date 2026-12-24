@@ -29,7 +29,7 @@ faqs:
         <h1>Find the critical exposures, fix the worst of them, and prove the fixes work.</h1>
         <p class="lede">Authorised security testing of your cloud estate, on-premises estate or web applications. In three weeks you get a ranked register of what is critically exposed and fixes for the top findings. Once you have released the fixes, we retest them.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book a 30-minute fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book a 30-minute fit call</a>
         </div>
     </div>
 </section>
@@ -246,7 +246,7 @@ faqs:
         <h2>Find out what is critically exposed.</h2>
         <p class="lede">Book a 30-minute fit call. We will agree the target, answer your questions and tell you if another kind of firm suits you better.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book the fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book the fit call</a>
             <a href="/offers/fractional-governance-lead/" class="btn btn-secondary btn-lg">See the retainer</a>
         </div>
     </div>
