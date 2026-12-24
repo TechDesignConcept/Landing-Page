@@ -39,6 +39,7 @@ jobs:
             if [ ! -f "_site/work/$slug/index.html" ]; then echo "The case study page /work/$slug/ is missing."; exit 1; fi
           done
           if [ ! -f _site/profile/index.html ]; then echo "The page /profile/ is missing."; exit 1; fi
+          if [ ! -f _site/assets/docs/joshua-argy-consultant-profile.pdf ]; then echo "The profile PDF is missing."; exit 1; fi
           if grep -R -l -i -F -e 'partnered delivery' -e 'assessor partner' _site --include='*.html'; then
             echo "A withdrawn partner claim is in the built site."
             exit 1
