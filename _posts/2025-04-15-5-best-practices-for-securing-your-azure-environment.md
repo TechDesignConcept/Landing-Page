@@ -4,7 +4,7 @@ title: "5 Best Practices for Securing Your Azure Environment"
 date: 2025-04-15
 last_modified_at: 2026-07-06
 author: "Joshua Argy"
-image: "/assets/imgs/a55cd087-202e-482d-a8dd-2e5c4cd13b79.png"
+image: "/assets/imgs/a55cd087-202e-482d-a8dd-2e5c4cd13b79.jpg"
 excerpt: "Learn the essential security practices to protect your Azure cloud environment from evolving threats."
 tags: [azure, security, cloud, best-practices]
 ---
