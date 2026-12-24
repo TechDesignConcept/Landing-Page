@@ -18,10 +18,10 @@ Bicep has matured significantly since its introduction, and with that maturity c
 Avoid generic `object` and `array` types. Instead, define precise types:
 
 ```bicep
-// ❌ Avoid
+// Avoid
 param networkConfig object
 
-// ✅ Prefer
+// Prefer
 type networkConfigType = {
   vnetName: string
   addressPrefix: string
@@ -43,7 +43,7 @@ param networkConfig networkConfigType
 When passing resource properties, use built-in resource types:
 
 ```bicep
-// ✅ Use resource-derived types for accurate typing
+// Prefer resource-derived types for accurate typing
 output storageAccountProperties resourceOutput<'Microsoft.Storage/storageAccounts@2023-01-01'> = storageAccount
 ```
 
@@ -52,10 +52,10 @@ output storageAccountProperties resourceOutput<'Microsoft.Storage/storageAccount
 Use the safe-dereference operator instead of verbose null checks:
 
 ```bicep
-// ❌ Verbose
+// Avoid: verbose
 var subnetId = virtualNetwork != null ? virtualNetwork.properties.subnets[0].id : ''
 
-// ✅ Clean
+// Prefer: clean
 var subnetId = virtualNetwork.?properties.?subnets[0].?id ?? ''
 ```
 
@@ -66,13 +66,13 @@ var subnetId = virtualNetwork.?properties.?subnets[0].?id ?? ''
 Never construct child resource names with string concatenation:
 
 ```bicep
-// ❌ Avoid
+// Avoid
 resource subnet 'Microsoft.Network/virtualNetworks/subnets@2023-09-01' = {
   name: '${vnetName}/mysubnet'
   // ...
 }
 
-// ✅ Prefer
+// Prefer
 resource vnet 'Microsoft.Network/virtualNetworks@2023-09-01' existing = {
   name: vnetName
 }
@@ -89,10 +89,10 @@ resource subnet 'Microsoft.Network/virtualNetworks/subnets@2023-09-01' = {
 Replace `resourceId()` and `reference()` with symbolic names:
 
 ```bicep
-// ❌ Avoid
+// Avoid
 output keyVaultUri string = reference(resourceId('Microsoft.KeyVault/vaults', kvName)).vaultUri
 
-// ✅ Prefer
+// Prefer
 resource keyVault 'Microsoft.KeyVault/vaults@2023-07-01' existing = {
   name: kvName
 }
@@ -136,12 +136,12 @@ resource functionApp 'Microsoft.Web/sites@2023-01-01' = {
 Always specify exact versions for reproducibility:
 
 ```bicep
-// ✅ Pinned version
+// Prefer: pinned version
 module storage 'br/public:avm/res/storage/storage-account:0.31.0' = {
   // ...
 }
 
-// ❌ Avoid unpinned or latest
+// Avoid unpinned or latest
 ```
 
 ### Module Naming is Optional
@@ -149,7 +149,7 @@ module storage 'br/public:avm/res/storage/storage-account:0.31.0' = {
 The `name` property for modules is no longer required:
 
 ```bicep
-// ✅ Modern syntax - name is optional
+// Prefer: modern syntax - name is optional
 module keyVault 'br/public:avm/res/key-vault/vault:0.13.3' = {
   params: {
     name: 'kv-${uniqueString(resourceGroup().id)}'

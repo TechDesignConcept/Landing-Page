@@ -7,6 +7,7 @@ role: "Data consultant"
 services:
  - Data Solutions
 summary: "Rebuilt data pipelines and Power BI dataflows, which cut report computation from over an hour to near instant."
+description: "Our principal rebuilt data pipelines and Power BI dataflows for an agriculture organisation, which cut report computation from over an hour to near instant."
 ---
 
 ## Challenge

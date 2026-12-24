@@ -7,6 +7,7 @@ role: "Identity consultant"
 services:
  - Security Solutions
 summary: "Assessed an identity platform at end of life and wrote the roadmap to Microsoft Entra, including integration with the HR system."
+description: "Our principal assessed a national not-for-profit's identity platform, which had reached end of life, and wrote the phased roadmap to Microsoft Entra."
 ---
 
 ## Challenge

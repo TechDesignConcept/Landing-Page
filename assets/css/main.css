@@ -834,6 +834,8 @@ main {
         transition: transform var(--dur-base) var(--ease), visibility 0s linear var(--dur-base);
         visibility: hidden;
         gap: 0;
+        max-height: calc(100vh - 64px); /* on a short screen the open menu scrolls */
+        overflow-y: auto;
     }
 
     .menu.active {
@@ -883,16 +885,6 @@ main {
         grid-template-columns: 1fr;
         gap: var(--space-5);
     }
-}
-
-.footer-section h4 {
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-2);
-    margin-bottom: var(--space-4);
-    font-weight: 500;
 }
 
 .footer-section p,
@@ -1581,6 +1573,15 @@ body::before {
     margin-bottom: var(--space-2);
 }
 
+/* The link blue is close to the text around it, so a link in a sentence is underlined too. */
+.post-content p a,
+.post-content li a,
+.privacy-card p a,
+.privacy-card li a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 .post-content > :first-child {
     margin-top: 0;
 }
@@ -1608,7 +1609,7 @@ body::before {
 }
 
 /* Markdown gives a table no wrapper, so on a phone the table itself scrolls. */
-@media (max-width: 768px) {
+@media (max-width: 520px) {
     .post-content table {
         display: block;
         overflow-x: auto;

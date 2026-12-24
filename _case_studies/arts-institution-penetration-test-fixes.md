@@ -8,6 +8,7 @@ services:
  - Security Solutions
  - Infrastructure Optimisation
 summary: "Fixed the vulnerabilities found in penetration testing, then made the public websites faster and more reliable."
+description: "Our principal led the team that fixed an arts and culture institution's penetration test findings, then made its public websites faster and more reliable."
 ---
 
 ## Challenge

@@ -5,7 +5,6 @@ description: What personal information the Tech Design Concept website collects,
 ---
 
 <style>
-  .privacy-hero { padding: var(--space-16) 0 var(--space-8); }
   .privacy-hero .meta-row {
     display: flex; flex-wrap: wrap; gap: var(--space-3);
     align-items: center; margin-top: var(--space-4);
@@ -42,8 +41,8 @@ description: What personal information the Tech Design Concept website collects,
     border: 1px solid rgba(255,255,255,0.08);
     backdrop-filter: blur(8px);
   }
-  .privacy-toc h3 {
-    font-size: 0.75rem; text-transform: uppercase;
+  .privacy-toc p {
+    font-size: 0.75rem; font-weight: 600; line-height: 1.1; text-transform: uppercase;
     letter-spacing: 0.12em; margin: 0 0 var(--space-3);
     color: var(--color-text-muted, #9aa4b2);
   }
@@ -108,7 +107,7 @@ description: What personal information the Tech Design Concept website collects,
     <div class="privacy-layout">
 
       <aside class="privacy-toc" aria-label="On this page">
-        <h3>On this page</h3>
+        <p>On this page</p>
         <ol>
           <li><a href="#about">About this policy</a></li>
           <li><a href="#what-you-send">What you send us</a></li>
@@ -146,7 +145,7 @@ description: What personal information the Tech Design Concept website collects,
         <article class="privacy-card" id="automatic">
           <h2>What is collected automatically</h2>
           <p>When you open a page, your browser sends your IP address and basic browser details to the companies that deliver the site. GitHub hosts the pages. Cloudflare carries the traffic and supplies the icon files. Cloudflare Web Analytics also measures page visits.</p>
-          <p>Google Analytics runs on every page. It collects your browser and device type and your approximate location. It also records the pages you view, scrolling, clicks on links that leave the site, file downloads and interactions with forms.</p>
+          <p>Google Analytics runs on every page. It collects your browser and device type and your approximate location. It also records how you reached the site (the page that referred you), the pages you view, scrolling, clicks on links that leave the site, file downloads and interactions with forms.</p>
           <p>Google Analytics records when the contact form is sent and when a link to a PDF is clicked. Depending on our Analytics settings, Google may also receive a hashed (scrambled) copy of contact details entered in a form on the site, such as an email address or phone number.</p>
         </article>
 
