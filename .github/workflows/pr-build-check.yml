@@ -43,3 +43,22 @@ jobs:
             echo "A withdrawn partner claim is in the built site."
             exit 1
           fi
+          attribution='Led by our principal before founding Tech Design Concept, while consulting with an Australian technology consultancy.'
+          company=_site/work/water-utility-azure-platform/index.html
+          if [ ! -f "$company" ]; then echo "$company is missing."; exit 1; fi
+          for f in _site/work/*/index.html; do
+            if [ "$f" = "$company" ]; then
+              if grep -q -F "$attribution" "$f"; then echo "$f carries the attribution line."; exit 1; fi
+            elif ! grep -q -F "$attribution" "$f"; then
+              echo "$f lacks the attribution line."
+              exit 1
+            fi
+          done
+      # .well-known is a dot-directory, which the action leaves out by default.
+      - name: Upload the built site
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: _site
+          include-hidden-files: true
+          retention-days: 7
