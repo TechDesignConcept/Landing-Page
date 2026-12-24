@@ -160,5 +160,5 @@ At Tech Design Concept, we help organisations design and implement Azure governa
 ## Where to next
 
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), including a policy baseline that passes audit.
-- **The proof:** [State government: secure network foundation](/work/state-government-secure-network/).
+- **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/).
 - **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).

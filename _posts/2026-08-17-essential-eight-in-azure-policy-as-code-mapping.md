@@ -38,7 +38,7 @@ Every control above can be clicked into existence and drift out of existence jus
 - **What-if and compliance checks in the deployment gate**, so a change that weakens the baseline fails review before it ships.
 - **Drift as a detectable event**: non-compliant resources surface in dashboards and Sentinel, not in the next audit's findings list.
 
-This is the pattern we shipped for a [state government secure network foundation](/work/state-government-secure-network/), where 100% of policies are Bicep-managed, and it is the default posture of our [Secure Landing Zones offer](/offers/secure-landing-zone/): a baseline of deployment guardrails aligned to Essential Eight intent, delivered as code with a catalogue your auditor can read.
+We run policy as code on a [water utility's Azure platform](/work/water-utility-azure-platform/), where it checks or enforces naming, tagging, access and logging rules when a resource is created, and it is the default posture of our [Secure Landing Zones offer](/offers/secure-landing-zone/): a baseline of deployment guardrails aligned to Essential Eight intent, delivered as code with a catalogue your auditor can read.
 
 ## The maturity conversation to have instead
 
@@ -47,5 +47,5 @@ The productive question is rarely "are we Essential Eight compliant in Azure". I
 ## Where to next
 
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), with an Essential Eight-intent policy baseline as code.
-- **The proof:** [State government: secure network foundation](/work/state-government-secure-network/), 100% Bicep-managed policies.
+- **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/).
 - **Related:** [Secure Copilot enablement under the Essential Eight](/blog/secure-copilot-enablement-under-the-essential-eight/) and [Azure Policy: governance at scale](/blog/azure-policy-governance-at-scale/).

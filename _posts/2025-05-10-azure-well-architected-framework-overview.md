@@ -123,5 +123,5 @@ At Tech Design Concept, we conduct Well-Architected assessments and help organis
 ## Where to next
 
 - **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), Well-Architected reviews on retainer.
-- **The proof:** [State government: secure network foundation](/work/state-government-secure-network/).
+- **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/).
 - **Related:** [Cloud Adoption Framework landing zones](/blog/cloud-adoption-framework-landing-zones/).

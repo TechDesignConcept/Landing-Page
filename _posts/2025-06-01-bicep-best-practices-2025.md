@@ -243,5 +243,5 @@ At Tech Design Concept, we help organisations establish Infrastructure as Code s
 ## Where to next
 
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), the fixed-price foundation shipped as Bicep.
-- **The proof:** [Multi-region hospitality: landing zones](/work/hospitality-operator-landing-zones/).
+- **The proof:** [Hospitality and travel - Bicep framework, Azure cost review and team training](/work/hospitality-operator-landing-zones/).
 - **Related:** [Getting started with Azure Verified Modules](/blog/getting-started-with-azure-verified-modules/).

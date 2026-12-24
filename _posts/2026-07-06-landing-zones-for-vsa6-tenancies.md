@@ -28,7 +28,7 @@ Agencies do not get to treat Azure Policy as optional decoration. The baseline t
 - **Encryption and SKU controls** covering storage, SQL, and the compute SKUs that bypass your hardening pipeline.
 - **Deployment guardrails aligned to Essential Eight intent**: restricting public network exposure, enforcing managed identities over keys, and blocking the legacy authentication paths that user application hardening is supposed to have killed.
 
-Express the entire baseline as code. A policy catalogue in a repo, with initiative assignments deployed by pipeline, is auditable in a way a portal screenshot never is. This is exactly how we delivered a [state government secure network foundation](/work/state-government-secure-network/): 100% of policies Bicep-managed.
+Express the entire baseline as code. A policy catalogue in a repo, with initiative assignments deployed by pipeline, is auditable in a way a portal screenshot never is. We use policy as code on a [water utility's Azure platform](/work/water-utility-azure-platform/), where it checks or enforces naming, tagging, access and logging rules when a resource is created.
 
 ## Identity: the baseline nobody wants to retrofit
 
@@ -54,4 +54,4 @@ That three-week shape is precisely what our [Secure Landing Zones offer](/offers
 
 - **The strategic view:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a fixed-price foundation in three weeks.
-- **The proof:** [State government secure network foundation](/work/state-government-secure-network/) and [state health cloud security uplift](/work/state-health-cloud-security/).
+- **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/) and [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).

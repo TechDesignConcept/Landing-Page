@@ -94,5 +94,5 @@ At Tech Design Concept, we help organisations adopt Infrastructure as Code pract
 ## Where to next
 
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), delivered entirely as Bicep in your repo.
-- **The proof:** [Multi-region hospitality: landing zones](/work/hospitality-operator-landing-zones/).
+- **The proof:** [Hospitality and travel - Bicep framework, Azure cost review and team training](/work/hospitality-operator-landing-zones/).
 - **Related:** [Bicep best practices](/blog/bicep-best-practices-2025/).

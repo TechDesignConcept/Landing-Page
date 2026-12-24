@@ -38,12 +38,12 @@ Your agency is now committed to Azure, M365, and Copilot until 2031. The questio
 
 The honest version: most agency platform teams are underweight for this. The work is well understood, but it is specialist work, and the panel incumbents that win volume licensing engagements are rarely the teams you want writing your Azure Policy baseline. The white space is hands-on-keyboard delivery: landing zones, policy-as-code, and governed Copilot enablement, delivered so the internal team can run the platform afterwards.
 
-That is the work Tech Design Concept does. Our [Secure Landing Zones offer](/offers/secure-landing-zone/) is a fixed-price, three-week, Cloud Adoption Framework-aligned foundation delivered as Bicep in your repo, and our track record includes a [state government secure network foundation](/work/state-government-secure-network/) delivered with 100% Bicep-managed policies.
+That is the work Tech Design Concept does. Our [Secure Landing Zones offer](/offers/secure-landing-zone/) is a fixed-price, three-week, Cloud Adoption Framework-aligned foundation delivered as Bicep in your repo, and our principal has led the [redesign of a state government Azure network](/work/state-government-secure-network/) across two tenancies.
 
 ## Where to next
 
 - **The follow-up post:** [Landing zones for VSA6 tenancies](/blog/landing-zones-for-vsa6-tenancies/) covers the architecture specifics.
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), fixed price, three weeks, full handover.
-- **The proof:** [State government secure network foundation](/work/state-government-secure-network/), delivered in 10 weeks.
+- **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/).
 
 *Sources: [DTA: five-year agreement with Microsoft](https://www.dta.gov.au/articles/dta-signs-new-5-year-agreement-microsoft-delivering-value-and-innovation-australian-government), [iTnews: DTA signs sixth iteration of Microsoft licensing deal](https://www.itnews.com.au/news/dta-signs-sixth-iteration-of-microsoft-licensing-deal-623893).*

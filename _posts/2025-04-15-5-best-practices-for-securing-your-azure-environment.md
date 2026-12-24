@@ -89,5 +89,5 @@ At Tech Design Concept, we specialise in helping organisations implement robust 
 ## Where to next
 
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a governed foundation with Defender and Sentinel wiring available as an add-on.
-- **The proof:** [State health: cloud security uplift](/work/state-health-cloud-security/).
+- **The proof:** [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).
 - **Related:** [Defender for Cloud: securing Azure workloads](/blog/defender-for-cloud-securing-azure-workloads/).
