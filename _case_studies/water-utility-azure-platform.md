@@ -13,7 +13,7 @@ summary: "Wrote the Azure landing zone architecture and the standards for worklo
 
 ## Challenge
 
-The utility's Azure estate was a constrained, brownfield environment in a single subscription. The target was a management group hierarchy aligned to the Cloud Adoption Framework, with separate platform subscriptions for connectivity, identity, management and security.
+The utility was uplifting its Azure platform. The work called for a landing zone architecture, standards for the workloads that land on it, and a team led through to production.
 
 ## Approach
 
@@ -23,7 +23,7 @@ Our principal leads the delivery team day to day. Internal engineers and vendor 
 
 The platform includes:
 
-- A secured regional network hub on Azure Virtual WAN.
+- A secured network hub.
 - Policy as code, which checks or enforces naming, tagging, access and logging rules when a resource is created.
 - Workload vending, which sets up a new workload's subscription, budget, access groups and identities, along with a repository and its pipelines.
 - An integration platform on Azure API Management across development, test and production, with its configuration held as code and a standard function app pattern.

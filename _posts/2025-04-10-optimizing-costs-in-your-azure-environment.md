@@ -113,5 +113,5 @@ At Tech Design Concept, we help organisations optimise their Azure environments 
 ## Where to next
 
 - **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), senior FinOps and architecture judgment on retainer.
-- **The proof:** [Mining and resources - post-acquisition migration of 112 IT applications](/work/global-mining-major-application-integration/).
+- **The proof:** [Hospitality and travel - Bicep framework, Azure cost review and team training](/work/hospitality-operator-landing-zones/).
 - **Related:** [Azure Well-Architected Framework overview](/blog/azure-well-architected-framework-overview/).

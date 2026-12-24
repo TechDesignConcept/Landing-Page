@@ -116,11 +116,12 @@ description: Tech Design Concept builds Azure landing zones, governance and secu
                 </div>
                 <h3>{{ featured.title }}</h3>
                 {% unless featured.contracted == "company" %}<p style="color:var(--text-2);font-family:var(--font-mono);font-size:0.8125rem">Led by our principal before founding Tech Design Concept, while consulting with an Australian technology consultancy.</p>{% endunless %}
-                <p>{{ featured.summary }}</p>
+                {% if featured.summary %}<p>{{ featured.summary }}</p>{% endif %}
                 <a href="{{ featured.url }}" class="btn-ghost">Read the case study <i class="fas fa-arrow-right"
                         aria-hidden="true"></i></a>
             </div>
             <div>
+                {% if featured.metrics %}
                 <div class="stat-row">
                     {% for m in featured.metrics %}
                     {% assign parts = m | split: '|' %}
@@ -131,6 +132,7 @@ description: Tech Design Concept builds Azure landing zones, governance and secu
                     </div>
                     {% endfor %}
                 </div>
+                {% endif %}
             </div>
         </article>
     </div>

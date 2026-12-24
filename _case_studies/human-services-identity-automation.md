@@ -5,7 +5,7 @@ industry: "Not-for-Profit · Human Services"
 year: "2023"
 role: "Identity consultant"
 services:
- - Security
+ - Security Solutions
 summary: "Assessed an identity platform at end of life and wrote the roadmap to Microsoft Entra, including integration with the HR system."
 ---
 

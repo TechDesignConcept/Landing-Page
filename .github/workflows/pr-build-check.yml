@@ -23,7 +23,7 @@ jobs:
             echo "A built URL carries a double slash (check url and baseurl in _config.yml)."
             exit 1
           fi
-          test -f _site/.well-known/security.txt
+          if [ ! -f _site/.well-known/security.txt ]; then echo "security.txt is missing."; exit 1; fi
           for f in _site/.htaccess _site/assets/files/signature-personal.html _site/assets/files/signature-work.html; do
             if [ -e "$f" ]; then echo "$f should not be published."; exit 1; fi
           done
@@ -32,8 +32,8 @@ jobs:
             exit 1
           fi
           studies=$(find _site/work -mindepth 2 -maxdepth 2 -name index.html | wc -l)
-          if [ "$studies" -lt 7 ]; then echo "$studies case study pages were built, not seven or more."; exit 1; fi
-          for slug in agricultural-authority-data-platform global-mining-major-application-integration \
+          if [ "$studies" -lt 8 ]; then echo "$studies case study pages were built, not eight or more."; exit 1; fi
+          for slug in agricultural-authority-data-platform arts-institution-penetration-test-fixes global-mining-major-application-integration \
             hospitality-operator-landing-zones human-services-identity-automation \
             state-government-secure-network state-health-cloud-security; do
             if [ ! -f "_site/work/$slug/index.html" ]; then echo "The case study page /work/$slug/ is missing."; exit 1; fi
@@ -45,6 +45,7 @@ jobs:
             exit 1
           fi
           attribution='Led by our principal before founding Tech Design Concept, while consulting with an Australian technology consultancy.'
+          # A second study with "contracted: company" needs its page allowed here too.
           company=_site/work/water-utility-azure-platform/index.html
           if [ ! -f "$company" ]; then echo "$company is missing."; exit 1; fi
           for f in _site/work/*/index.html; do
@@ -57,6 +58,7 @@ jobs:
           done
       # .well-known is a dot-directory, which the action leaves out by default.
       - name: Upload the built site
+        if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
           name: site

@@ -8,7 +8,7 @@
             {% for s in include.study.services %}<span class="tag">{{ s }}</span>{% endfor %}
         </div>
         <h3>{{ include.study.title }}</h3>
-        <p>{{ include.study.summary }}</p>
+        {% if include.study.summary %}<p>{{ include.study.summary }}</p>{% endif %}
         <a href="{{ include.study.url }}" class="btn-ghost">Read case study <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     <div>
