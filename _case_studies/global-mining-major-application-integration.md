@@ -1,5 +1,5 @@
 ---
-title: "Global mining major - post-acquisition application integration"
+title: "Mining and resources - post-acquisition migration of 112 IT applications"
 client: "Confidential - mining and resources company"
 industry: "Mining & Resources"
 year: "2023 to 2024"

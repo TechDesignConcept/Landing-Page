@@ -1,5 +1,5 @@
 ---
-title: "State health department - cloud security uplift"
+title: "State health department - security governance for cloud adoption"
 client: "Confidential - state health department"
 industry: "Healthcare · Government"
 year: "2022 to 2023"
