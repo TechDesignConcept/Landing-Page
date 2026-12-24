@@ -44,7 +44,7 @@
     /* Color: brand accent */
     --accent: #0078D4;
     --accent-hover: #3392DD;
-    --link: #3392DD; /* 5.3:1 on --bg-2, 5.9:1 on --bg-0; --accent is under 4.5:1 for small text */
+    --link: #3392DD; /* Links and small accent text: 5.3:1 on --bg-2, 5.9:1 on --bg-0; --accent is under 4.5:1 */
     --link-hover: #50A8F0;
     --accent-glow: rgba(0, 120, 212, 0.35);
     --accent-glow-soft: rgba(0, 120, 212, 0.08);
@@ -560,7 +560,7 @@ main {
 .card-team .role {
     font-family: var(--font-mono);
     font-size: 0.8125rem;
-    color: var(--accent);
+    color: var(--link);
     text-transform: uppercase;
     letter-spacing: 0.06em;
     margin-bottom: var(--space-3);
@@ -839,6 +839,7 @@ main {
     .menu.active {
         transform: translateY(0);
         visibility: visible;
+        transition-delay: 0s; /* the links take focus as soon as the menu opens */
     }
 
     .menu li {
@@ -1248,7 +1249,7 @@ select.form-control {
 
 .step .step-num {
     font-family: var(--font-mono);
-    color: var(--accent);
+    color: var(--link);
     font-size: 0.75rem;
     letter-spacing: 0.06em;
 }
@@ -1526,14 +1527,19 @@ body::before {
 .card-num {
     font-family: var(--font-mono);
     font-size: 0.6875rem;
-    color: var(--accent);
+    color: var(--link);
     letter-spacing: 0.08em;
     display: block;
 }
 
 /* ── Eyebrow accent colour ──────────────────────────────────── */
 .eyebrow--accent {
-    color: var(--accent);
+    color: var(--link);
+}
+
+/* The page sets this figure to var(--accent) inline; it is small text, so it takes the link blue. */
+#roi-net {
+    --accent: var(--link);
 }
 
 /* ── CTA band vertical line ─────────────────────────────────── */
