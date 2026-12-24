@@ -17,6 +17,8 @@ jobs:
         with:
           source: ./
           destination: ./_site
+          # Posts dated forward are built here, so a broken one fails before its date.
+          future: true
       - name: Check the built site
         run: |
           if grep -R -l 'techdesignconcept.com//' _site --include='*.html' --include='*.xml'; then
