@@ -3,7 +3,6 @@
 name: PR build check
 on:
   pull_request:
-    branches: [main]
 
 permissions:
   contents: read
@@ -30,5 +29,17 @@ jobs:
           done
           if grep -R -l -F -e 'TDC engagement (Tier 2)' -e 'tdcFee' _site --include='*.html' --include='*.js'; then
             echo "Unconfirmed Modern AI Enablement pricing is in the built site."
+            exit 1
+          fi
+          studies=$(find _site/work -mindepth 2 -maxdepth 2 -name index.html | wc -l)
+          if [ "$studies" -lt 7 ]; then echo "$studies case study pages were built, not seven or more."; exit 1; fi
+          for slug in agricultural-authority-data-platform global-mining-major-application-integration \
+            hospitality-operator-landing-zones human-services-identity-automation \
+            state-government-secure-network state-health-cloud-security; do
+            if [ ! -f "_site/work/$slug/index.html" ]; then echo "The case study page /work/$slug/ is missing."; exit 1; fi
+          done
+          if [ ! -f _site/profile/index.html ]; then echo "The page /profile/ is missing."; exit 1; fi
+          if grep -R -l -i -F -e 'partnered delivery' -e 'assessor partner' _site --include='*.html'; then
+            echo "A withdrawn partner claim is in the built site."
             exit 1
           fi
