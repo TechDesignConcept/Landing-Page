@@ -36,7 +36,7 @@ A useful heuristic: if the statement of work could be delivered by three senior 
 
 ## Where we fit, stated plainly
 
-Tech Design Concept is a principal-only boutique: landing zones, governance, security, and AI enablement on Azure, for Australian enterprise and government. The model is deliberately narrow: [fixed-price productised offers](/rate-card/) for well-understood problems, [day rates](/rate-card/) for the ones that are not, delivery as code, and handover as the exit criterion. The proof lives in the [case studies](/work/) of work our principal has led: state health, state government, mining, hospitality, human services.
+Tech Design Concept is a principal-only boutique: landing zones, governance, security, and AI enablement on Azure, for Australian enterprise and government. The model is deliberately narrow: [fixed-price productised offers](/rate-card/) for well-understood problems, [day rates](/rate-card/) for the ones that are not, delivery as code, and handover as the exit criterion. The proof lives in the [case studies](/work/) of work our principal has led: water, state health, state government, mining, hospitality, human services.
 
 If your engagement needs a bench of forty, we will say so on the fit call and point you at firms that do that well. That sentence, incidentally, is question four working in your favour.
 

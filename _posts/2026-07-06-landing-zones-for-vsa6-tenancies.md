@@ -54,4 +54,4 @@ That three-week shape is precisely what our [Secure Landing Zones offer](/offers
 
 - **The strategic view:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a fixed-price foundation in three weeks.
-- **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/) and [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).
+- **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/) and [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).

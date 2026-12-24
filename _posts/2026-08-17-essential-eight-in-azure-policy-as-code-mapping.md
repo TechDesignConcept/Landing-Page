@@ -47,5 +47,5 @@ The productive question is rarely "are we Essential Eight compliant in Azure". I
 ## Where to next
 
 - **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), with an Essential Eight-intent policy baseline as code.
-- **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/).
+- **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/).
 - **Related:** [Secure Copilot enablement under the Essential Eight](/blog/secure-copilot-enablement-under-the-essential-eight/) and [Azure Policy: governance at scale](/blog/azure-policy-governance-at-scale/).
