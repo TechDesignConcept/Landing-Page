@@ -8,10 +8,13 @@ layout: default
         </p>
         <div class="meta-row" style="margin-bottom:var(--space-5)">
             {% if page.industry %}<span class="tag">{{ page.industry }}</span>{% endif %}
+            {% if page.year %}<span class="tag">{{ page.year }}</span>{% endif %}
+            {% if page.role %}<span class="tag">{{ page.role }}</span>{% endif %}
             {% if page.duration %}<span class="tag">{{ page.duration }}</span>{% endif %}
             {% for s in page.services %}<span class="tag">{{ s }}</span>{% endfor %}
         </div>
         <h1>{{ page.title }}</h1>
+        {% unless page.contracted == "company" %}<p style="margin-top:var(--space-4);color:var(--text-2);font-family:var(--font-mono);font-size:0.8125rem">Led by our principal before founding Tech Design Concept, while consulting with an Australian technology consultancy.</p>{% endunless %}
         {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
         {% if page.client %}<p style="color:var(--text-2);font-family:var(--font-mono);font-size:0.8125rem">{{ page.client }}</p>{% endif %}
 
