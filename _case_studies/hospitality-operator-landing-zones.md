@@ -1,5 +1,5 @@
 ---
-title: "Multi-region hospitality operator - Azure landing zones and network re-architecture"
+title: "Hospitality and travel - Bicep framework, Azure cost review and team training"
 client: "Confidential - hospitality and travel operator"
 industry: "Hospitality & Travel"
 year: "2023"

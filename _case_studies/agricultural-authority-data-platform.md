@@ -1,5 +1,5 @@
 ---
-title: "National agricultural authority - data platform migration"
+title: "Agriculture - rebuilt data pipelines and Power BI dataflows"
 client: "Confidential - agriculture sector organisation"
 industry: "Agriculture"
 year: "2022"

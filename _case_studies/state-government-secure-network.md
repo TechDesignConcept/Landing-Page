@@ -1,6 +1,6 @@
 ---
-title: "State government agency - secure Azure network architecture"
-client: "Confidential - state government agency"
+title: "State government - hub-and-spoke Azure network across two tenancies"
+client: "Confidential - state government"
 industry: "Government"
 year: "2022"
 role: "Technical lead"
@@ -12,7 +12,7 @@ summary: "Replaced an over-segmented Azure network with a hub-and-spoke model ac
 
 ## Challenge
 
-The agency's Azure network was over-segmented, which was causing excess cost and delay. It had four firewalls and six web application firewalls.
+The Azure network was over-segmented, which was causing excess cost and delay. It had four firewalls and six web application firewalls.
 
 ## Approach
 
