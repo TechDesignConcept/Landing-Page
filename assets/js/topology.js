@@ -105,8 +105,8 @@
             ctx.fillStyle = ACCENT;
             ctx.fill();
 
-            /* Pill label. Below 1280px the labels would cross the headline or the tag chips. */
-            if (W < 1280) return;
+            /* Pill label. Below 1312px the labels would cross the headline or the tag chips. */
+            if (W < 1312) return;
             ctx.font         = '500 11px "Geist Mono", ui-monospace, monospace';
             ctx.textAlign    = 'center';
             ctx.textBaseline = 'middle';
