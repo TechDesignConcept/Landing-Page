@@ -105,7 +105,8 @@
             ctx.fillStyle = ACCENT;
             ctx.fill();
 
-            /* Pill label */
+            /* Pill label. Below 480px the labels would cover the headline and the tag chips. */
+            if (W < 480) return;
             ctx.font         = '500 11px "Geist Mono", ui-monospace, monospace';
             ctx.textAlign    = 'center';
             ctx.textBaseline = 'middle';
