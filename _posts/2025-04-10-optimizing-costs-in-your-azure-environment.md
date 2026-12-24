@@ -16,7 +16,7 @@ Cloud computing offers numerous advantages, including scalability, flexibility, 
 One of the most effective ways to reduce Azure costs is ensuring you're not over-provisioning resources.
 
 ### Implementation strategies:
-- **Analyze usage patterns** with Azure Monitor and Cost Management tools
+- **Analyse usage patterns** with Azure Monitor and Cost Management tools
 - **Identify under-utilised VMs** and downsize them to appropriate instance types
 - **Consider Azure reservations** for consistently used resources
 - **Scale down or turn off non-production environments** during off-hours
@@ -64,13 +64,13 @@ Proper storage management can reduce storage costs by 30-60% for many organisati
 
 ## 5. Leverage Azure Hybrid Benefit
 
-If you have existing Microsoft licenses, Azure Hybrid Benefit can provide significant savings.
+If you have existing Microsoft licences, Azure Hybrid Benefit can provide significant savings.
 
 ### Implementation strategies:
-- **Utilise Windows Server licenses** with Software Assurance for Azure VMs
-- **Apply SQL Server licenses** to Azure SQL Database or SQL Managed Instance
-- **Document license usage** to ensure compliance
-- **Consider migrating on-premises workloads** to take advantage of existing licenses
+- **Utilise Windows Server licences** with Software Assurance for Azure VMs
+- **Apply SQL Server licences** to Azure SQL Database or SQL Managed Instance
+- **Document licence usage** to ensure compliance
+- **Consider migrating on-premises workloads** to take advantage of existing licences
 
 Azure Hybrid Benefit can save up to 40% on Windows VMs and up to 55% on SQL Server deployments.
 
@@ -79,7 +79,7 @@ Azure Hybrid Benefit can save up to 40% on Windows VMs and up to 55% on SQL Serv
 Network costs can be overlooked but offer opportunities for optimisation.
 
 ### Implementation strategies:
-- **Analyze network traffic patterns** to identify optimisation opportunities
+- **Analyse network traffic patterns** to identify optimisation opportunities
 - **Use Azure ExpressRoute for predictable, high-volume connections** to on-premises environments
 - **Implement content delivery networks (CDNs)** for frequent data access
 - **Optimise application designs** to reduce unnecessary data transfers

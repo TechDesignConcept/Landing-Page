@@ -113,7 +113,7 @@ Whitelist applications that can run on VMs:
 
 ### File Integrity Monitoring
 Track changes to critical system files:
-- Detect unauthorized modifications
+- Detect unauthorised modifications
 - Monitor configuration files
 - Track registry changes (Windows)
 - Integration with Change Tracking
