@@ -118,10 +118,10 @@ At Tech Design Concept, we conduct Well-Architected assessments and help organis
 
 ---
 
-*This is the first in a series exploring each WAF pillar in detail. Stay tuned for deep-dives into reliability, security, and more.*
-
 ## Where to next
 
-- **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), Well-Architected reviews on retainer.
+- **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), senior Azure architecture judgment on retainer, in three tiers.
 - **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/).
-- **Related:** [Cloud Adoption Framework landing zones](/blog/cloud-adoption-framework-landing-zones/).
+- **Related:** [Optimising costs in your Azure environment: 7 practical tips](/blog/optimizing-costs-in-your-azure-environment/).
+
+If you want to talk through a workload that needs a Well-Architected review, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

@@ -242,6 +242,8 @@ At Tech Design Concept, we help organisations establish Infrastructure as Code s
 
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), the fixed-price foundation shipped as Bicep.
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a Cloud Adoption Framework-aligned foundation delivered as Bicep in your repo in 3 weeks, at a fixed price.
 - **The proof:** [Hospitality and travel - Bicep framework, Azure cost review and team training](/work/hospitality-operator-landing-zones/).
-- **Related:** [Getting started with Azure Verified Modules](/blog/getting-started-with-azure-verified-modules/).
+- **Related:** [Getting started with Azure Verified Modules: accelerate your Bicep deployments](/blog/getting-started-with-azure-verified-modules/).
+
+If you want to talk through your Bicep standards and pipelines, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

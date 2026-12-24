@@ -120,10 +120,10 @@ At Tech Design Concept, we help organisations design and implement Landing Zones
 
 ---
 
-*Next in this series: Deep-diving into networking design decisions for Azure Landing Zones.*
-
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a CAF-aligned foundation in three weeks at a fixed price.
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a Cloud Adoption Framework-aligned foundation delivered as Bicep in your repo in 3 weeks, at a fixed price.
 - **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/).
-- **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
+- **Related:** [Landing zones for VSA6 tenancies: an architecture guide](/blog/landing-zones-for-vsa6-tenancies/).
+
+If you want to talk through the foundation your Azure workloads will run on, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

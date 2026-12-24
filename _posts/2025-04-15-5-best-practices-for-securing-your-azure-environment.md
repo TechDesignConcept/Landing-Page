@@ -84,10 +84,10 @@ At Tech Design Concept, we specialise in helping organisations implement robust 
 
 ---
 
-*This article is part of our series on cloud security best practices. Stay tuned for more insights on protecting your cloud environment.*
-
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a governed foundation with Defender and Sentinel wiring available as an add-on.
-- **The proof:** [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).
-- **Related:** [Defender for Cloud: securing Azure workloads](/blog/defender-for-cloud-securing-azure-workloads/).
+- **The offer:** [Critical Exposure Assessment](/offers/critical-exposure-assessment/), authorised security testing of one target, with fixes for the top findings.
+- **The proof:** [Human services NFP - identity assessment and Microsoft Entra roadmap](/work/human-services-identity-automation/).
+- **Related:** [Microsoft Defender for Cloud: securing your Azure workloads](/blog/defender-for-cloud-securing-azure-workloads/).
+
+If you want to talk through how your Azure environment is secured, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

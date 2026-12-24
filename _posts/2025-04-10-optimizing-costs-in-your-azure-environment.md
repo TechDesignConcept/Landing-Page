@@ -108,10 +108,10 @@ At Tech Design Concept, we help organisations optimise their Azure environments 
 
 ---
 
-*Want to learn more about cloud cost optimisation? Check out our upcoming webinar on Azure cost management best practices.*
-
 ## Where to next
 
-- **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), senior FinOps and architecture judgment on retainer.
+- **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), senior Azure architecture judgment on retainer, in three tiers.
 - **The proof:** [Hospitality and travel - Bicep framework, Azure cost review and team training](/work/hospitality-operator-landing-zones/).
-- **Related:** [Azure Well-Architected Framework overview](/blog/azure-well-architected-framework-overview/).
+- **Related:** [Azure Well-Architected Framework: building cloud solutions that last](/blog/azure-well-architected-framework-overview/).
+
+If you want to talk through where your Azure costs can come down, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

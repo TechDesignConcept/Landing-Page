@@ -46,6 +46,8 @@ The productive question is rarely "are we Essential Eight compliant in Azure". I
 
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), with an Essential Eight-intent policy baseline as code.
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a fixed-price foundation with a policy baseline that maps to CIS and Essential Eight controls.
 - **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/).
-- **Related:** [Secure Copilot enablement under the Essential Eight](/blog/secure-copilot-enablement-under-the-essential-eight/) and [Azure Policy: governance at scale](/blog/azure-policy-governance-at-scale/).
+- **Related:** [Azure Policy: implementing governance at scale](/blog/azure-policy-governance-at-scale/).
+
+If you want to talk through which Essential Eight controls belong in your Azure platform, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

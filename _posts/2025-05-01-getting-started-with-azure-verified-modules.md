@@ -89,10 +89,10 @@ At Tech Design Concept, we help organisations adopt Infrastructure as Code pract
 
 ---
 
-*Interested in learning more about Bicep and AVM? Follow our blog for upcoming deep-dives into specific module implementations.*
-
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), delivered entirely as Bicep in your repo.
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a Cloud Adoption Framework-aligned foundation delivered as Bicep in your repo in 3 weeks, at a fixed price.
 - **The proof:** [Hospitality and travel - Bicep framework, Azure cost review and team training](/work/hospitality-operator-landing-zones/).
-- **Related:** [Bicep best practices](/blog/bicep-best-practices-2025/).
+- **Related:** [Bicep best practices in 2025: writing production-ready infrastructure code](/blog/bicep-best-practices-2025/).
+
+If you want to talk through using Azure Verified Modules in your own deployments, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

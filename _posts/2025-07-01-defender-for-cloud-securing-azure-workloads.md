@@ -163,10 +163,10 @@ At Tech Design Concept, we help organisations implement comprehensive security s
 
 ---
 
-*Want to dive deeper? Our upcoming post will cover integrating Defender for Cloud with Microsoft Sentinel for advanced threat detection.*
-
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), with Defender and Sentinel wiring as an add-on.
-- **The proof:** [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).
-- **Related:** [Five practices for securing your Azure environment](/blog/5-best-practices-for-securing-your-azure-environment/).
+- **The offer:** [Critical Exposure Assessment](/offers/critical-exposure-assessment/), authorised security testing of one target, with fixes for the top findings.
+- **The proof:** [Arts and culture - penetration test fixes and faster public websites](/work/arts-institution-penetration-test-fixes/).
+- **Related:** [5 best practices for securing your Azure environment](/blog/5-best-practices-for-securing-your-azure-environment/).
+
+If you want to talk through your Defender for Cloud recommendations and what to fix first, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

@@ -155,10 +155,10 @@ At Tech Design Concept, we help organisations design and implement Azure governa
 
 ---
 
-*Next up: Implementing tagging strategies that actually work in enterprise environments.*
-
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), including a policy baseline that passes audit.
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a fixed-price foundation with a policy baseline that maps to CIS and Essential Eight controls.
 - **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/).
-- **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
+- **Related:** [Essential Eight in Azure: a policy-as-code mapping](/blog/essential-eight-in-azure-policy-as-code-mapping/).
+
+If you want to talk through which policies to audit and which to enforce, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).
