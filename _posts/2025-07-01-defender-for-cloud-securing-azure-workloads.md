@@ -9,8 +9,6 @@ excerpt: "Explore how Microsoft Defender for Cloud provides comprehensive securi
 tags: [azure, security, defender, cspm, threat-protection]
 ---
 
-# Microsoft Defender for Cloud: Securing Your Azure Workloads
-
 Security in the cloud is a shared responsibility, and Microsoft Defender for Cloud is your primary tool for understanding and improving your security posture. In this post, we'll explore how to leverage Defender for Cloud effectively.
 
 ## What Defender for Cloud Provides

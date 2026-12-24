@@ -9,8 +9,6 @@ excerpt: "Discover how Azure Verified Modules (AVM) can dramatically accelerate 
 tags: [azure, bicep, avm, infrastructure-as-code, devops]
 ---
 
-# Getting Started with Azure Verified Modules: Accelerate Your Bicep Deployments
-
 If you've spent time writing Bicep templates from scratch, you know the effort involved in creating production-ready, well-architected infrastructure code. Azure Verified Modules (AVM) changes the game by providing Microsoft-maintained, community-supported modules that follow best practices out of the box.
 
 ## What Are Azure Verified Modules?

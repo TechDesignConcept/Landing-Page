@@ -39,7 +39,7 @@
     /* Color — text */
     --text-0: #F5F5F7;
     --text-1: #A1A1AA;
-    --text-2: #71717A;
+    --text-2: #8A8A94; /* 5.2:1 on --bg-2, 5.8:1 on --bg-0 (WCAG AA for small text) */
 
     /* Color — brand accent */
     --accent: #0078D4;
@@ -813,6 +813,10 @@ main {
 @media (max-width: 768px) {
     .menu-toggle {
         display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
     }
 
     .menu {
@@ -821,8 +825,7 @@ main {
         left: 0;
         right: 0;
         flex-direction: column;
-        background: rgba(10, 10, 10, 0.95);
-        backdrop-filter: blur(12px);
+        background: var(--bg-0);
         padding: var(--space-4) var(--space-5);
         border-bottom: 1px solid var(--border);
         transform: translateY(calc(-100% - 64px));
@@ -1366,7 +1369,10 @@ select.form-control {
     background: var(--surface-2, transparent);
 }
 
-@media (max-width: 1400px) {
+/* The nav is about 234px wide including its right offset. Beside a 1200px
+   container it only has room above roughly 1700px; below that it covered
+   the content's right edge. */
+@media (max-width: 1700px) {
     .services-nav {
         display: none;
     }

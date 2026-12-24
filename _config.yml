@@ -2,8 +2,9 @@
 title: Tech Design Concept
 email: info@techdesignconcept.com
 description: Your Trusted Partner for Expert Azure and Cloud Consulting Services
-baseurl: "/" # the subpath of your site, e.g. /blog
-url: "https://techdesignconcept.com/" # the base hostname & protocol for your site
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://techdesignconcept.com" # the base hostname & protocol for your site (no trailing slash)
+locale: en_AU
 
 # Build settings
 markdown: kramdown
@@ -24,8 +25,15 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+# Dot-directories to publish. Setting this replaces Jekyll's default
+# ([".htaccess"]), so .htaccess is no longer copied to the site.
+include:
+  - .well-known
+
 # Exclude from processing
 exclude:
+  - assets/files/signature-personal.html
+  - assets/files/signature-work.html
   - README.md
   - CNAME
   - howto/

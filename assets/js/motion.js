@@ -25,9 +25,8 @@
         const match = raw.match(/([\d.]+)/);
         return match ? parseFloat(match[1]) : 0;
     }
-    function renderNumber(el, value, suffix, prefix) {
-        const rounded = value >= 100 ? Math.round(value) : value.toFixed(value % 1 ? 1 : 0);
-        el.textContent = (prefix || '') + rounded + (suffix || '');
+    function renderNumber(el, value, suffix, prefix, decimals) {
+        el.textContent = (prefix || '') + value.toFixed(decimals) + (suffix || '');
     }
     const statIo = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
@@ -36,12 +35,14 @@
             const target = parseTarget(el);
             const suffix = el.dataset.suffix || '';
             const prefix = el.dataset.prefix || '';
+            /* Decimals follow the target, so a whole-number stat never flickers through fractions. */
+            const decimals = target % 1 !== 0 ? 1 : 0;
             const duration = 1400;
             const start = performance.now();
             function frame(now) {
                 const t = Math.min((now - start) / duration, 1);
                 const eased = 1 - Math.pow(1 - t, 3);
-                renderNumber(el, target * eased, suffix, prefix);
+                renderNumber(el, target * eased, suffix, prefix, decimals);
                 if (t < 1) requestAnimationFrame(frame);
             }
             requestAnimationFrame(frame);

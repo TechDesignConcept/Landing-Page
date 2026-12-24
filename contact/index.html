@@ -36,6 +36,7 @@ description: Get in touch with Tech Design Concept to discuss your Azure engagem
                                 <option value="">Select a service</option>
                                 <option>Secure Landing Zones Setup</option>
                                 <option>Fractional Governance Lead (Retainer)</option>
+                                <option>Modern AI Enablement</option>
                                 <option>Azure Consulting (Day Rate)</option>
                                 <option>Governance &amp; Security Audit</option>
                                 <option>Just exploring options</option>
@@ -48,9 +49,10 @@ description: Get in touch with Tech Design Concept to discuss your Azure engagem
                         <input type="hidden" name="_subject" value="Tech Design Concept website inquiry">
                         <!-- Honeypot: bots fill this; Formspree discards submissions where it is non-empty -->
                         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+                        <p id="contact-error" class="form-error" role="alert" hidden></p>
                         <button type="submit" class="btn btn-lg">Send message <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
                     </form>
-                    <div id="contact-success" class="form-success" hidden>
+                    <div id="contact-success" class="form-success" role="status" hidden>
                         <h3 style="margin-bottom:var(--space-2)">Thanks. Message received.</h3>
                         <p>We'll get back to you within one business day.</p>
                     </div>

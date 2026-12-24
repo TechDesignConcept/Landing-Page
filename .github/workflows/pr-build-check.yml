@@ -1,0 +1,34 @@
+# Builds the site with the GitHub Pages environment on every pull request,
+# because the Pages branch build only runs after a merge to main.
+name: PR build check
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with the GitHub Pages Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check the built site
+        run: |
+          if grep -R -l 'techdesignconcept.com//' _site --include='*.html' --include='*.xml'; then
+            echo "A built URL carries a double slash (check url and baseurl in _config.yml)."
+            exit 1
+          fi
+          test -f _site/.well-known/security.txt
+          for f in _site/.htaccess _site/assets/files/signature-personal.html _site/assets/files/signature-work.html; do
+            if [ -e "$f" ]; then echo "$f should not be published."; exit 1; fi
+          done
+          if grep -R -l -F -e 'TDC engagement (Tier 2)' -e 'tdcFee' _site --include='*.html' --include='*.js'; then
+            echo "Unconfirmed Modern AI Enablement pricing is in the built site."
+            exit 1
+          fi

@@ -9,8 +9,6 @@ excerpt: "Understand how Azure Landing Zones from the Cloud Adoption Framework p
 tags: [azure, caf, cloud-adoption-framework, landing-zones, enterprise]
 ---
 
-# Azure Landing Zones: Your Foundation for Enterprise Cloud Adoption
-
 One of the most common mistakes I see organisations make when adopting Azure is jumping straight into deploying workloads without establishing proper foundations. Azure Landing Zones, part of the Cloud Adoption Framework (CAF), provide a proven architecture for building that foundation right from the start.
 
 ## What Is a Landing Zone?

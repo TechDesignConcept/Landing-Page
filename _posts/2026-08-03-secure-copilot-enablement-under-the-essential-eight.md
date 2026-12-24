@@ -8,8 +8,6 @@ excerpt: "Most Copilot rollouts stall at the gap between licensed and safely dep
 tags: [copilot, governance, security, essential-eight, purview, m365]
 ---
 
-# Secure Copilot Enablement Under the Essential Eight
-
 There are two kinds of Copilot rollout. The first buys licences, turns it on, and discovers its permission debt when Copilot cheerfully surfaces a salary spreadsheet in an answer. The second treats Copilot as what it is: a search engine with a language model attached, pointed at everything your identity can touch. That second framing is the whole game, and it is why governed enablement is a security programme before it is a productivity one.
 
 VSA6 has put Copilot within procurement reach of every Commonwealth agency, and the same pressure is landing on enterprise boards. The licences are the easy part. Here is the work that separates "deployed" from "defensible".

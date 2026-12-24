@@ -18,6 +18,16 @@
         });
     });
 
+    /* If the viewport widens past the mobile layout while the menu is open,
+       the toggle disappears: close the menu so page scrolling is not left locked. */
+    window.addEventListener('resize', function () {
+        if (menu.classList.contains('active') && getComputedStyle(toggle).display === 'none') {
+            menu.classList.remove('active');
+            toggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+    });
+
     document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' && menu.classList.contains('active')) {
             menu.classList.remove('active');
