@@ -6,10 +6,13 @@
 
     const submitBtn = form.querySelector('button[type="submit"]');
     const originalBtnLabel = submitBtn ? submitBtn.textContent.trim() : 'Send';
+    const errorBox = document.getElementById('contact-error');
+    const errorText = 'Sorry, something went wrong sending your message. Please email info@techdesignconcept.com directly.';
 
     form.addEventListener('submit', function (e) {
         e.preventDefault();
         const data = new FormData(form);
+        if (errorBox) { errorBox.hidden = true; }
 
         if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Sending…'; }
 
@@ -31,7 +34,12 @@
         }).catch(function (err) {
             if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = originalBtnLabel; }
             console.error('Contact form submit failed:', err);
-            alert('Sorry, something went wrong sending your message. Please email info@techdesignconcept.com directly.');
+            if (errorBox) {
+                errorBox.textContent = errorText;
+                errorBox.hidden = false;
+            } else {
+                alert(errorText);
+            }
         });
     });
 })();
