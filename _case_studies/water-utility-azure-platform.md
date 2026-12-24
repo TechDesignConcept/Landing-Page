@@ -26,7 +26,7 @@ The platform includes:
 - A secured network hub.
 - Policy as code, which checks or enforces naming, tagging, access and logging rules when a resource is created.
 - Workload vending, which sets up a new workload's subscription, budget, access groups and identities, along with a repository and its pipelines.
-- An integration platform on Azure API Management across development, test and production, with its configuration held as code and a standard function app pattern.
+- An integration platform across development, test and production, with its configuration held as code.
 
 ## Outcome
 
