@@ -1,30 +1,27 @@
 ---
-title: "Human services NFP - identity lifecycle automation"
+title: "Human services NFP - identity assessment and Microsoft Entra roadmap"
 client: "Confidential - national not-for-profit"
 industry: "Not-for-Profit · Human Services"
-duration: "6 weeks"
+year: "2023"
+role: "Identity consultant"
 services:
  - Security
- - DevOps & Automation
-summary: "Automated end-to-end identity lifecycle for a national human-services NFP, sourcing joiners, movers, and leavers from the HRM system and provisioning Entra ID, Jira, and line-of-business access without manual tickets."
-metrics:
- - "5|+|systems automated"
- - "100|%|HRM-driven provisioning"
- - "0|%|manual tickets remaining"
+summary: "Assessed an identity platform at end of life and wrote the roadmap to Microsoft Entra, including integration with the HR system."
 ---
 
 ## Challenge
 
-A national not-for-profit delivering human services across hundreds of sites was spending hours every week processing access change tickets by hand. Joiners waited days for accounts, leavers kept access after termination, and the HR team and IT team had no shared source of truth for who should have what.
-
-Audit findings flagged identity hygiene as a compliance risk. The NFP needed a durable fix - not another person hired into the ticket queue.
+A national disability and healthcare provider was running a legacy identity platform that had reached end of life. The way forward had to fit security frameworks and budget.
 
 ## Approach
 
-We made the HRM system the single source of truth. Azure Logic Apps picked up joiner/mover/leaver events and drove provisioning across Entra ID, Jira, and the organisation's line-of-business systems, using each system's native API. Every run was idempotent and auditable, with results written back to a central log and alerts raised on exceptions.
+Our principal assessed the platform and wrote a phased roadmap to Microsoft Entra. The recommendations covered:
 
-Access packages and Conditional Access policies were aligned to role definitions sourced from the HRM record, so a role change in HR automatically adjusted downstream access on the next sync. Key Vault held all API credentials; RBAC kept the automation itself inside a tight blast radius.
+- Role-based access and automated user provisioning.
+- Changes to Conditional Access and MFA.
+- Emergency access accounts and separate admin accounts.
+- Monitoring and audit policies for identity risk and access violations.
 
 ## Outcome
 
-Joiner access went from multi-day to same-day. Leaver de-provisioning became automatic on the termination effective date. The IT team's ticket queue for access changes dropped effectively to zero, and the NFP closed out the compliance finding that triggered the engagement. The automation has continued to run in production with only light maintenance since handover.
+The engagement was an assessment and a roadmap, not a delivery. It gave the provider a phased plan for moving from the legacy platform to Microsoft Entra, in line with security frameworks and budget.

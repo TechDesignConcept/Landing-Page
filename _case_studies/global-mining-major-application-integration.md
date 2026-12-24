@@ -1,34 +1,29 @@
 ---
 title: "Global mining major - post-acquisition application integration"
-client: "Confidential - ASX-listed resources company"
+client: "Confidential - mining and resources company"
 industry: "Mining & Resources"
+year: "2023 to 2024"
+role: "Tech lead"
 duration: "8 months"
 services:
  - Cloud Migration
- - DevOps & Automation
- - Security
-summary: "Integrated 112+ business applications from an acquired subsidiary into the parent Azure estate in eight months, using a standardised landing-zone pattern that cut downstream tracking errors by roughly 70%."
-featured: true
+summary: "Led the post-acquisition migration of 112 IT applications, with a tracking app that cut manual errors by 70%."
 metrics:
- - "112|+|applications integrated"
- - "8|mo|end-to-end delivery"
- - "70|%|fewer tracking errors"
+ - "112||applications migrated in one programme"
+ - "8|mo|to complete the migration"
+ - "70|%|fewer manual tracking errors"
 ---
 
 ## Challenge
 
-Following a major acquisition, more than 112 business applications had to be lifted out of the subsidiary's environment and integrated into the parent group's Azure estate - on a tight programme deadline, under strict security and compliance controls, and without disrupting operational systems across active industrial sites.
-
-The inherited estate was heterogeneous: a mix of legacy VM workloads, SaaS integrations, and application-specific networking requirements. Each application had its own owner, its own release cadence, and its own definition of "done."
+After an acquisition, 112 IT applications had to be migrated. The project was well behind schedule when our principal took it over, with regulatory, security and integration problems to work through.
 
 ## Approach
 
-We designed a repeatable landing-zone pattern in Bicep aligned to the Azure Cloud Adoption Framework, so every migrated application dropped into a known-good security and networking baseline. Identity was consolidated on Entra ID with Conditional Access and Defender for Cloud enabled across every in-scope subscription from day one.
+Our principal planned and led the migration as tech lead, and worked through the regulatory, security and integration problems.
 
-Delivery ran on Azure DevOps pipelines promoting through dev / UAT / prod, with Azure Policy enforcing tagging, encryption, and diagnostic settings automatically. A Power App backed by SharePoint replaced spreadsheet-based runbook handover, giving the programme team a single source of truth and cutting the error rate on application status reporting by roughly 70%.
-
-Workloads were grouped into migration waves, and each wave followed the same track: discovery, landing-zone prep, pilot cutover, full cutover, and stabilisation. FinOps guardrails were built in from the start so cost anomalies surfaced immediately rather than at month-end.
+To track application transitions, our principal built a Power App that recorded each application's hosting model, identity provider and key requirements.
 
 ## Outcome
 
-All 112+ applications were integrated inside the eight-month window, on time and without a material production incident. The landing-zone pattern became the reference implementation for subsequent Azure work across the group. The parent company's platform team took over operations at handover, supported by the runbooks, pipelines, and documentation we left behind.
+The 112 applications were migrated within eight months, with no data loss and minimal service disruption. The tracking app cut manual tracking errors by 70% and gave everyone a clear view of progress.
