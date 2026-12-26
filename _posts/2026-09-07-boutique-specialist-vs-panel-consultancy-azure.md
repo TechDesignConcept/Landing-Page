@@ -42,6 +42,8 @@ If your engagement needs a bench of forty, we will say so on the fit call and po
 
 ## Where to next
 
-- **The pricing:** [Rate card](/rate-card/), productised offers first, day rates for work that doesn't fit one.
-- **The proof:** [Case studies](/work/), across water, government, health, and resources.
+- **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), senior Azure architecture judgment on retainer, in three tiers.
+- **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/).
 - **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
+
+If you want to talk through whether a boutique suits your engagement, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

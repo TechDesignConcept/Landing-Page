@@ -2,7 +2,7 @@
 layout: post
 title: "Azure Policy: Implementing Governance at Scale"
 date: 2025-06-15
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/azure-policy-governance.png"
 excerpt: "Learn how to use Azure Policy effectively to enforce compliance, prevent misconfigurations, and maintain governance across your Azure estate."
@@ -151,14 +151,12 @@ module policyAssignment 'br/public:avm/ptn/authorization/policy-assignment:0.5.3
 
 Azure Policy is essential for maintaining governance as your Azure environment scales. By starting with audit mode, leveraging built-in policies, and managing policies as code, you can implement effective governance without impeding development velocity.
 
-At Tech Design Concept, we help organisations design and implement Azure governance frameworks that balance control with agility. [Contact us](/contact/) to discuss your governance requirements.
-
----
-
-*Next up: Implementing tagging strategies that actually work in enterprise environments.*
+At Tech Design Concept, we help organisations design and implement Azure governance frameworks that balance control with agility.
 
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), including a policy baseline that passes audit.
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a fixed-price foundation with a policy baseline that maps to CIS and Essential Eight controls.
 - **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/).
-- **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
+- **Related:** [Essential Eight in Azure: a policy-as-code mapping](/blog/essential-eight-in-azure-policy-as-code-mapping/).
+
+If you want to talk through which policies to audit and which to enforce, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

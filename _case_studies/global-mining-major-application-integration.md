@@ -8,6 +8,7 @@ duration: "8 months"
 services:
  - Cloud Migration
 summary: "Led the post-acquisition migration of 112 IT applications, with a tracking app that cut manual errors by 70%."
+description: "Our principal led the post-acquisition migration of 112 IT applications for a mining and resources company, with a tracking app that cut manual errors by 70%."
 metrics:
  - "112||applications migrated in one programme"
  - "8|mo|to complete the migration"
