@@ -8,6 +8,7 @@ services:
  - DevOps & Automation
  - Infrastructure Optimisation
 summary: "Built a Bicep framework that cut manual provisioning time by 40%, reviewed Azure costs across the tenant, and trained the internal team to run it."
+description: "For a hospitality and travel operator, our principal built a Bicep framework that cut manual provisioning time by 40%, and trained the internal team to run it."
 ---
 
 ## Challenge

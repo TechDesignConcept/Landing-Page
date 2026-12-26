@@ -36,4 +36,14 @@
             toggle.focus();
         }
     });
+
+    /* While the menu is open, Tab and Shift+Tab cycle through the toggle and the menu links. */
+    document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Tab' || !menu.classList.contains('active')) return;
+        const stops = [toggle].concat(Array.from(menu.querySelectorAll('a')));
+        const at = stops.indexOf(document.activeElement);
+        const next = e.shiftKey ? (at <= 0 ? stops.length - 1 : at - 1) : (at + 1) % stops.length;
+        e.preventDefault();
+        stops[next].focus();
+    });
 })();

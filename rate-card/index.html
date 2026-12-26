@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Rate Card
-description: Transparent pricing for Azure consulting. Fixed-price offers first, day rates for bespoke work. No "contact us for pricing".
+description: Fixed prices for Secure Landing Zones and the governance retainer, scoped quotes for the Critical Exposure Assessment and Modern AI Enablement, and day rates.
 faqs:
   - q: "Are the prices GST inclusive?"
     a: "No. All prices are ex GST, invoiced fortnightly. Fixed-price offers invoice on their own milestones."
   - q: "Is there a minimum engagement?"
     a: "Yes. Strategic advisory has a 1-day minimum; principal architect work has a 5-day minimum. There is no hourly billing at all."
   - q: "Should we take a productised offer or day rates?"
-    a: "If your engagement fits a productised offer, take it: clearer scope, fixed price, more value. Day rates are the escape hatch for work that genuinely doesn't fit a package."
+    a: "If your engagement fits a productised offer, take it, because the scope is clearer. Secure Landing Zones and the retainer have fixed prices. The Critical Exposure Assessment and Modern AI Enablement get a scoped quote after a fit call. Day rates are for work that doesn't fit an offer."
   - q: "How do we start?"
     a: "Book a 30-minute fit call. We'll tell you which offer or day-rate engagement fits, or point you somewhere else if we're not the right call."
 ---
@@ -16,8 +16,8 @@ faqs:
 <section class="page-header">
     <div class="container">
         <p class="eyebrow">Rate card</p>
-        <h1>Transparent pricing.<br>Productised first.</h1>
-        <p class="lede">Start with a fixed-price offer. The day rates below are for work that doesn't fit one. No hourly billing, no surprise scope, no "contact us for pricing".</p>
+        <h1>Fixed prices, scoped quotes<br>and day rates.</h1>
+        <p class="lede">Start with an offer. Secure Landing Zones and the retainer have fixed prices. The Critical Exposure Assessment and Modern AI Enablement get a scoped quote after a fit call. The day rates below are for work that doesn't fit an offer.</p>
     </div>
 </section>
 
@@ -25,7 +25,7 @@ faqs:
     <div class="container">
         <p class="eyebrow">Start here</p>
         <h2 class="mb-6">Productised offers.</h2>
-        <div class="grid-3">
+        <div class="grid-4">
             <div class="card card-service reveal">
                 <p class="eyebrow">Delivery</p>
                 <h3>Secure Landing Zones</h3>
@@ -43,9 +43,16 @@ faqs:
             <div class="card card-service reveal">
                 <p class="eyebrow">Platform</p>
                 <h3>Modern AI Enablement</h3>
-                <p class="lede">Fixed-fee tiers &middot; 90 days</p>
-                <p>A governed, production-grade AI platform on Azure: AI Foundry landing zone, GitHub Copilot and Claude Code enablement with measured baselines, M365 Copilot readiness, and an Essential Eight-aligned governance pack. Tiers scoped on the fit call.</p>
+                <p class="lede">Tiers quoted on scope &middot; 90 days</p>
+                <p>A governed, production-grade AI platform on Azure: Microsoft Foundry landing zone, GitHub Copilot and Claude Code enablement with measured baselines, M365 Copilot readiness, and an Essential Eight-aligned governance pack. Tiers scoped on the fit call.</p>
                 <p><a href="/offers/modern-ai-enablement/" class="btn">See the offer</a></p>
+            </div>
+            <div class="card card-service reveal">
+                <p class="eyebrow">Security</p>
+                <h3>Critical Exposure Assessment</h3>
+                <p class="lede">Scoped and quoted after a fit call</p>
+                <p>Authorised security testing of a cloud estate, an on-premises estate, or web applications and APIs, with fixes for up to 10 of the top findings.</p>
+                <p><a href="/offers/critical-exposure-assessment/" class="btn">See the offer</a></p>
             </div>
         </div>
     </div>
@@ -71,7 +78,7 @@ faqs:
             <div class="card card-service reveal">
                 <p class="eyebrow">Principal architect</p>
                 <h3>A$2,400 / day</h3>
-                <p>Solution design, landing zone architecture, security and governance design, Bicep and IaC authoring, technical leadership on delivery. 5-day minimum engagement.</p>
+                <p>Solution design, landing zone architecture, security and governance design, security remediation, hardening and detection, Bicep and IaC authoring, technical leadership on delivery. 5-day minimum engagement.</p>
             </div>
         </div>
         <div class="card reveal mt-6">
@@ -99,7 +106,7 @@ faqs:
             <div class="reveal">
                 <p>The Australian market for senior Azure consulting sits at A$1,800 to A$3,000 per day for independents. Big 4 and tier-1 boutiques charge A$2,800 to A$4,500 commercially but stack project managers and junior architects on top.</p>
                 <p>Tech Design Concept is a Principal-only boutique with regulated-industry experience. The Principal rate sits alongside tier-1 panel pricing but delivers a named senior practitioner - no pyramid, no hand-offs.</p>
-                <p>If your engagement fits a productised offer, take it. You'll get more value, a clearer scope, and a fixed price. The day rates are the escape hatch - not the default.</p>
+                <p>If your engagement fits a productised offer, take it, because the scope is clearer. Secure Landing Zones and the retainer have fixed prices. We scope the Critical Exposure Assessment and Modern AI Enablement with you on a fit call, then quote. The day rates are for work that doesn't fit an offer.</p>
             </div>
         </div>
     </div>
@@ -114,7 +121,7 @@ faqs:
         <h2>Not sure which fits?</h2>
         <p class="lede">Book a 30-minute fit call. We'll tell you which offer (or day-rate engagement) fits your situation - or recommend someone else if we're not the right call.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book the fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book the fit call</a>
             <a href="/services/" class="btn btn-secondary btn-lg">See all services</a>
         </div>
     </div>

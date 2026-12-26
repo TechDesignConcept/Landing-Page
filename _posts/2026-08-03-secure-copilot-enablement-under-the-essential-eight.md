@@ -48,6 +48,8 @@ This is the productivity half of our [Modern AI Enablement](/offers/modern-ai-en
 
 ## Where to next
 
-- **The offer:** [Modern AI Enablement](/offers/modern-ai-enablement/), a governed AI platform and measured Copilot rollout in 90 days.
+- **The offer:** [Modern AI Enablement](/offers/modern-ai-enablement/), a governed AI platform on Azure in 90 days, with M365 Copilot readiness.
 - **The proof:** [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).
-- **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
+- **Related:** [Essential Eight in Azure: a policy-as-code mapping](/blog/essential-eight-in-azure-policy-as-code-mapping/).
+
+If you want to talk through what to fix before you turn Copilot on, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

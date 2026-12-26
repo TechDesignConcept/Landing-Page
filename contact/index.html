@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Contact
-description: Get in touch with Tech Design Concept to discuss your Azure engagement.
+description: Get in touch with Tech Design Concept to discuss your cloud or cyber security engagement.
 ---
 
 <section class="page-header">
@@ -11,6 +11,28 @@ description: Get in touch with Tech Design Concept to discuss your Azure engagem
         <p class="lede">Tell us about what you're working on. We aim to reply within one business day.</p>
     </div>
 </section>
+
+<section class="section" id="fit-call">
+    <div class="container">
+        <div class="grid-2">
+            <div class="reveal">
+                <p class="eyebrow">Fit call</p>
+                <h2>Start with a 30-minute fit call.</h2>
+            </div>
+            <div class="reveal">
+                <p>We talk through what you're working on and which offer or day-rate engagement suits it. If we're not the right firm for the work, we'll tell you.</p>
+                <p>Bring a short outline of the system or project, what you need done, and your questions. If you want a web application tested, your Head of Engineering should join.</p>
+                {% if site.booking_url and site.booking_url != "" %}
+                <p><a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book a fit call</a></p>
+                {% else %}
+                <p>To arrange one, send the form below. Say that you'd like a fit call and which times suit you.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr class="section-divider">
 
 <section class="section">
     <div class="container">
@@ -37,7 +59,8 @@ description: Get in touch with Tech Design Concept to discuss your Azure engagem
                                 <option>Secure Landing Zones Setup</option>
                                 <option>Fractional Cloud Governance Lead (Retainer)</option>
                                 <option>Modern AI Enablement</option>
-                                <option>Azure Consulting (Day Rate)</option>
+                                <option>Critical Exposure Assessment</option>
+                                <option>Consulting (Day Rate)</option>
                                 <option>Governance &amp; Security Audit</option>
                                 <option>Just exploring options</option>
                             </select>
@@ -51,6 +74,7 @@ description: Get in touch with Tech Design Concept to discuss your Azure engagem
                         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
                         <p id="contact-error" class="form-error" role="alert" hidden></p>
                         <button type="submit" class="btn btn-lg">Send message <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                        <p class="mt-4" style="font-size:0.875rem">Our <a href="/privacy/" style="text-decoration:underline">privacy policy</a> says what happens to what you send.</p>
                     </form>
                     <div id="contact-success" class="form-success" role="status" hidden>
                         <h3 style="margin-bottom:var(--space-2)">Thanks. Message received.</h3>

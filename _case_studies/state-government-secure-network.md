@@ -8,6 +8,7 @@ services:
  - Security Solutions
  - Infrastructure Optimisation
 summary: "Replaced an over-segmented Azure network with a hub-and-spoke model across two tenancies, with one firewall and one web application firewall in each."
+description: "Our principal replaced a state government's over-segmented Azure network with a hub-and-spoke model across two tenancies, which reduced cost."
 ---
 
 ## Challenge

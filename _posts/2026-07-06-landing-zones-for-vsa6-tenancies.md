@@ -52,6 +52,8 @@ That three-week shape is precisely what our [Secure Landing Zones offer](/offers
 
 ## Where to next
 
-- **The strategic view:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a fixed-price foundation in three weeks.
-- **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/) and [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a Cloud Adoption Framework-aligned foundation delivered as Bicep in your repo in 3 weeks, at a fixed price.
+- **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/).
+- **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
+
+If you want to talk through a landing zone for your agency, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

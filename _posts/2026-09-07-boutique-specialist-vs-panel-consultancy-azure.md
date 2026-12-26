@@ -36,12 +36,14 @@ A useful heuristic: if the statement of work could be delivered by three senior 
 
 ## Where we fit, stated plainly
 
-Tech Design Concept is a principal-only boutique: landing zones, governance, security, and AI enablement on Azure, for Australian enterprise and government. The model is deliberately narrow: [fixed-price productised offers](/rate-card/) for well-understood problems, [day rates](/rate-card/) for the ones that are not, delivery as code, and handover as the exit criterion. The proof lives in the [case studies](/work/) from our principal's record: water, state health, state government, mining, hospitality, human services.
+Tech Design Concept is a principal-only boutique: landing zones, governance, security, and AI enablement on Azure, for Australian enterprise and government. The model is deliberately narrow: [productised offers](/rate-card/), at a fixed price or a scoped quote, for well-understood problems, [day rates](/rate-card/) for the ones that are not, delivery as code, and handover as the exit criterion. The proof lives in the [case studies](/work/) from our principal's record: water, state health, state government, mining, hospitality, human services.
 
 If your engagement needs a bench of forty, we will say so on the fit call and point you at firms that do that well. That sentence, incidentally, is question four working in your favour.
 
 ## Where to next
 
-- **The pricing:** [Transparent rate card](/rate-card/), productised offers first, day rates as the escape hatch.
-- **The proof:** [Case studies](/work/), across water, government, health, and resources.
+- **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), senior Azure architecture judgment on retainer, in three tiers.
+- **The proof:** [Water utility - Azure landing zone architecture, standards and delivery](/work/water-utility-azure-platform/).
 - **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
+
+If you want to talk through whether a boutique suits your engagement, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

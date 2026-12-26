@@ -2,7 +2,7 @@
 layout: post
 title: "Bicep Best Practices in 2025: Writing Production-Ready Infrastructure Code"
 date: 2025-06-01
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/bicep-best-practices.png"
 excerpt: "Master the latest Bicep best practices to write cleaner, more maintainable Infrastructure as Code for your Azure deployments."
@@ -18,10 +18,10 @@ Bicep has matured significantly since its introduction, and with that maturity c
 Avoid generic `object` and `array` types. Instead, define precise types:
 
 ```bicep
-// ❌ Avoid
+// Avoid
 param networkConfig object
 
-// ✅ Prefer
+// Prefer
 type networkConfigType = {
   vnetName: string
   addressPrefix: string
@@ -43,7 +43,7 @@ param networkConfig networkConfigType
 When passing resource properties, use built-in resource types:
 
 ```bicep
-// ✅ Use resource-derived types for accurate typing
+// Prefer resource-derived types for accurate typing
 output storageAccountProperties resourceOutput<'Microsoft.Storage/storageAccounts@2023-01-01'> = storageAccount
 ```
 
@@ -52,10 +52,10 @@ output storageAccountProperties resourceOutput<'Microsoft.Storage/storageAccount
 Use the safe-dereference operator instead of verbose null checks:
 
 ```bicep
-// ❌ Verbose
+// Avoid: verbose
 var subnetId = virtualNetwork != null ? virtualNetwork.properties.subnets[0].id : ''
 
-// ✅ Clean
+// Prefer: clean
 var subnetId = virtualNetwork.?properties.?subnets[0].?id ?? ''
 ```
 
@@ -66,13 +66,13 @@ var subnetId = virtualNetwork.?properties.?subnets[0].?id ?? ''
 Never construct child resource names with string concatenation:
 
 ```bicep
-// ❌ Avoid
+// Avoid
 resource subnet 'Microsoft.Network/virtualNetworks/subnets@2023-09-01' = {
   name: '${vnetName}/mysubnet'
   // ...
 }
 
-// ✅ Prefer
+// Prefer
 resource vnet 'Microsoft.Network/virtualNetworks@2023-09-01' existing = {
   name: vnetName
 }
@@ -89,10 +89,10 @@ resource subnet 'Microsoft.Network/virtualNetworks/subnets@2023-09-01' = {
 Replace `resourceId()` and `reference()` with symbolic names:
 
 ```bicep
-// ❌ Avoid
+// Avoid
 output keyVaultUri string = reference(resourceId('Microsoft.KeyVault/vaults', kvName)).vaultUri
 
-// ✅ Prefer
+// Prefer
 resource keyVault 'Microsoft.KeyVault/vaults@2023-07-01' existing = {
   name: kvName
 }
@@ -136,12 +136,12 @@ resource functionApp 'Microsoft.Web/sites@2023-01-01' = {
 Always specify exact versions for reproducibility:
 
 ```bicep
-// ✅ Pinned version
+// Prefer: pinned version
 module storage 'br/public:avm/res/storage/storage-account:0.31.0' = {
   // ...
 }
 
-// ❌ Avoid unpinned or latest
+// Avoid unpinned or latest
 ```
 
 ### Module Naming is Optional
@@ -149,7 +149,7 @@ module storage 'br/public:avm/res/storage/storage-account:0.31.0' = {
 The `name` property for modules is no longer required:
 
 ```bicep
-// ✅ Modern syntax - name is optional
+// Prefer: modern syntax - name is optional
 module keyVault 'br/public:avm/res/key-vault/vault:0.13.3' = {
   params: {
     name: 'kv-${uniqueString(resourceGroup().id)}'
@@ -209,9 +209,10 @@ type tagType = {
 ### Address Diagnostic Codes
 
 Pay attention to BCP warnings:
-- **BCP036/BCP037** - May indicate incorrect property names
-- **BCP081** - Suggests using newer API versions
-- **BCP035** - Type mismatches requiring correction
+- **BCP036** - A property value has the wrong data type
+- **BCP037** - A property isn't defined in the resource type
+- **BCP081** - Bicep can't find the resource type or API version, so it can't validate the properties before deployment
+- **BCP035** - A required property is missing from the resource definition
 
 ### Use Bicep Linter Configuration
 
@@ -234,14 +235,12 @@ Pay attention to BCP warnings:
 
 Following these best practices will result in Bicep code that is easier to maintain, more secure, and better aligned with the latest language capabilities. The investment in writing clean infrastructure code pays dividends as your Azure estate grows.
 
-At Tech Design Concept, we help organisations establish Infrastructure as Code standards and implement robust deployment pipelines. [Contact us](/contact/) to discuss how we can improve your IaC practices.
-
----
-
-*Want hands-on help with your Bicep templates? We offer code reviews and training sessions tailored to your team's needs.*
+At Tech Design Concept, we help organisations establish Infrastructure as Code standards and implement robust deployment pipelines.
 
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), the fixed-price foundation shipped as Bicep.
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a Cloud Adoption Framework-aligned foundation delivered as Bicep in your repo in 3 weeks, at a fixed price.
 - **The proof:** [Hospitality and travel - Bicep framework, Azure cost review and team training](/work/hospitality-operator-landing-zones/).
-- **Related:** [Getting started with Azure Verified Modules](/blog/getting-started-with-azure-verified-modules/).
+- **Related:** [Getting started with Azure Verified Modules: accelerate your Bicep deployments](/blog/getting-started-with-azure-verified-modules/).
+
+If you want to talk through your Bicep standards and pipelines, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

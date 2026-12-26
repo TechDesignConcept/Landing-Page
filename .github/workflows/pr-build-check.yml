@@ -17,6 +17,8 @@ jobs:
         with:
           source: ./
           destination: ./_site
+          # Posts dated forward are built here, so a broken one fails before its date.
+          future: true
       - name: Check the built site
         run: |
           if grep -R -l 'techdesignconcept.com//' _site --include='*.html' --include='*.xml'; then
@@ -38,6 +40,10 @@ jobs:
             state-government-secure-network state-health-cloud-security; do
             if [ ! -f "_site/work/$slug/index.html" ]; then echo "The case study page /work/$slug/ is missing."; exit 1; fi
           done
+          offer=_site/offers/critical-exposure-assessment/index.html
+          if [ ! -f "$offer" ]; then echo "The page /offers/critical-exposure-assessment/ is missing."; exit 1; fi
+          if ! grep -q -F 'FAQPage' "$offer"; then echo "$offer lacks the FAQPage data."; exit 1; fi
+          if grep -q -F -e 'A$' -e 'priceCurrency' "$offer"; then echo "$offer carries a price."; exit 1; fi
           if [ ! -f _site/profile/index.html ]; then echo "The page /profile/ is missing."; exit 1; fi
           if [ ! -f _site/assets/docs/joshua-argy-consultant-profile.pdf ]; then echo "The profile PDF is missing."; exit 1; fi
           if grep -R -l -i -F -e 'partnered delivery' -e 'assessor partner' _site --include='*.html'; then

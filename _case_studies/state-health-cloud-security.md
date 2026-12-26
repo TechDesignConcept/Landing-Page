@@ -7,6 +7,7 @@ role: "Cloud security lead"
 services:
  - Security Solutions
 summary: "Led security governance for the department's cloud adoption and cut security approval delays by 50% by automating clearance workflows."
+description: "Our principal led security governance for a state health department's cloud adoption and cut security approval delays by 50% by automating clearance workflows."
 featured: true
 metrics:
  - "50|%|cut in security approval delays"

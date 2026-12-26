@@ -9,6 +9,7 @@ services:
  - Landing Zones
  - DevOps & Automation
 summary: "Wrote the Azure landing zone architecture and the standards for workloads that land on it, and led the team that took it into production, with a secured network hub, policy as code, workload vending and an integration platform."
+description: "Our principal wrote the Azure landing zone architecture and workload standards for a water utility, and led the team that took the platform into production."
 ---
 
 ## Challenge

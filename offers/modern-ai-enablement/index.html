@@ -1,11 +1,11 @@
 ---
 layout: default
 title: Modern AI Enablement
-description: A governed, production-grade AI platform on Azure in 90 days. Azure AI Foundry landing zone, GitHub Copilot and Claude Code enablement, M365 Copilot readiness, and an Essential Eight-aligned governance overlay.
+description: A governed AI platform on Azure in 90 days. Microsoft Foundry landing zone, GitHub Copilot and Claude Code enablement, and Essential Eight-aligned governance.
 offer:
   name: "Modern AI Enablement"
   service_type: "AI platform engineering and governance"
-  description: "Stand up a governed, production-grade AI platform on Azure: AI Foundry landing zone, GitHub Copilot and Claude Code enablement with measured baselines, M365 Copilot readiness, and an Essential Eight-aligned responsible AI pack. Fixed-fee tiers."
+  description: "Stand up a governed, production-grade AI platform on Azure: Microsoft Foundry landing zone, GitHub Copilot and Claude Code enablement with measured baselines, M365 Copilot readiness, and an Essential Eight-aligned responsible AI pack. Tiers quoted on scope."
 faqs:
   - q: "Why both GitHub Copilot and Claude Code?"
     a: "Because different tools win on different work. We deploy them side by side with spend caps, policy, and a productivity baseline, so the numbers, not the vendor, settle the debate."
@@ -14,21 +14,21 @@ faqs:
   - q: "How does this relate to the Essential Eight?"
     a: "Every control we deploy maps onto an Essential Eight and AU AI Assurance Framework one-pager for your CISO. Governance is built in from day one, not documented after the fact."
   - q: "What does it cost?"
-    a: "Fixed-fee tiers scoped on a 30-minute fit call: a platform foundation tier and a full platform-plus-productivity tier, with an optional fractional AI platform lead retainer after delivery. No time-and-materials."
+    a: "There is a platform foundation tier and a full platform-plus-productivity tier, and each is quoted on scope after a 30-minute fit call. A fractional AI platform lead retainer is optional after delivery. No time-and-materials."
   - q: "Do you resell licences?"
     a: "No. You contract directly with Microsoft and Anthropic; we stay vendor-honest because we sell outcomes, not margin on licences."
   - q: "What do we have at the end?"
-    a: "A Bicep-deployed AI Foundry platform your team runs, engineers on Copilot and Claude Code with a productivity baseline, knowledge workers ready on M365 Copilot, and a responsible AI pack your CISO has signed off."
+    a: "A Bicep-deployed Microsoft Foundry platform your team runs, engineers on Copilot and Claude Code with a productivity baseline, knowledge workers ready on M365 Copilot, and a responsible AI pack your CISO has signed off."
 ---
 
 <section class="page-header">
     <div class="container">
         <p class="eyebrow">Productised offer</p>
         <h1>AI pilots everywhere,<br>production nowhere? Fixed.</h1>
-        <p class="lede">A governed, production-grade AI platform on Azure in 90 days: AI Foundry as the single governance surface, engineers on GitHub Copilot and Claude Code with measured baselines, and an Essential Eight-aligned story your CISO can sign.</p>
+        <p class="lede">A governed, production-grade AI platform on Azure in 90 days: Microsoft Foundry as the single governance surface, engineers on GitHub Copilot and Claude Code with measured baselines, and an Essential Eight-aligned story your CISO can sign.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book a 30-minute fit call</a>
-            <a href="/rate-card/" class="btn btn-secondary btn-lg">See all pricing</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book a 30-minute fit call</a>
+            <a href="/rate-card/" class="btn btn-secondary btn-lg">See the rate card</a>
         </div>
     </div>
 </section>
@@ -58,7 +58,7 @@ faqs:
             <div class="card card-service reveal">
                 <span class="icon-tile"><i class="fas fa-sitemap" aria-hidden="true"></i></span>
                 <h3>A governed AI platform</h3>
-                <p>Azure AI Foundry hub and projects deployed as Bicep: private networking, Entra identity with per-agent managed identities, content safety, Azure Policy, and Defender wired in.</p>
+                <p>Microsoft Foundry resource and projects deployed as Bicep: private networking, Entra identity with per-agent managed identities, content safety, Azure Policy, and Defender wired in.</p>
             </div>
             <div class="card card-service reveal">
                 <span class="icon-tile"><i class="fas fa-code-branch" aria-hidden="true"></i></span>
@@ -94,7 +94,7 @@ faqs:
             <div class="reveal">
                 <p class="eyebrow">Weeks 2 to 6 · Platform build</p>
                 <h3>Foundry landing zone, deployed as code.</h3>
-                <p>Hub and projects via Bicep, private endpoints and egress control, model routing policy across Azure OpenAI, Claude, and open-weight models, logging into Sentinel, and two production-ready agent patterns.</p>
+                <p>Foundry resource and projects via Bicep, private endpoints and egress control, model routing policy across Azure OpenAI, Claude, and open-weight models, logging into Sentinel, and two production-ready agent patterns.</p>
             </div>
             <div class="reveal">
                 <p class="eyebrow">Weeks 4 to 10 · Productivity rollout</p>
@@ -137,7 +137,7 @@ faqs:
             <div class="reveal">
                 <h3>Included</h3>
                 <ul>
-                    <li>Azure AI Foundry landing zone (hub, projects, Bicep IaC)</li>
+                    <li>Microsoft Foundry landing zone (Foundry resource, projects, Bicep IaC)</li>
                     <li>Identity and RBAC through Entra, per-agent managed identities</li>
                     <li>Private networking: VNets, private endpoints, egress control</li>
                     <li>Content safety, Azure Policy, and Defender for Cloud wiring</li>
@@ -171,11 +171,11 @@ faqs:
 
 <section class="cta-band">
     <div class="container">
-        <p class="eyebrow">Fixed-fee tiers · 90 days · vendor-honest</p>
+        <p class="eyebrow">Tiers quoted on scope · 90 days · vendor-honest</p>
         <h2>Ready to get AI out of pilot purgatory?</h2>
         <p class="lede">Book a 30-minute fit call. We'll map where you are, which tier fits, and what 90 days from now should look like. If this isn't the right engagement, we'll say so.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book the fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book the fit call</a>
             <a href="/offers/secure-landing-zone/" class="btn btn-secondary btn-lg">Need the Azure foundation first?</a>
         </div>
     </div>
