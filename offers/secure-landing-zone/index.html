@@ -9,13 +9,13 @@ offer:
   description: "A production-grade Azure Landing Zone built to the Cloud Adoption Framework, delivered as Bicep in your repo in 3 weeks with full handover. Fixed price."
 faqs:
   - q: "Can it really be done in 3 weeks?"
-    a: "Yes, because the design is opinionated and the IaC is already written. We're deploying a proven pattern to your tenant, not inventing one."
+    a: "Yes, because the scope is fixed and the design is opinionated. You sign off the architecture in week 1, the landing zone deploys from Bicep in week 2, and week 3 is knowledge transfer and handover."
   - q: "Will we be locked in?"
     a: "No. You receive the full Bicep repo and runbook. The offer is explicitly designed for handover, not retainer-capture."
   - q: "What if our environment is unusual?"
     a: "A 30-minute fit call confirms this is the right engagement for you. If it isn't, we'll tell you and recommend what is."
   - q: "Do you do compliance frameworks?"
-    a: "The policy baseline maps to CIS and Essential 8 controls. Formal IRAP assessment is partnered delivery, quoted separately."
+    a: "The policy baseline maps to CIS and Essential Eight controls, and you receive a policy catalogue your auditor can read."
   - q: "What happens after handover?"
     a: "Thirty days of post-handover email support, then your team owns it. If you want ongoing governance oversight, that's the Fractional Cloud Governance Lead retainer."
   - q: "How do we start?"
@@ -26,9 +26,9 @@ faqs:
     <div class="container">
         <p class="eyebrow">Productised offer</p>
         <h1>Your Azure foundation,<br>production-ready in 3 weeks.</h1>
-        <p class="lede">A fixed-price Azure Landing Zone built by the engineer who has landed platforms for state health, federal government, and a global mining major. A$55,000 - not a six-month engagement.</p>
+        <p class="lede">A fixed-price Azure Landing Zone built by the principal who wrote a water utility's Azure landing zone architecture and led the team that took it into production. A$55,000 - not a six-month engagement.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book a 30-minute fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book a 30-minute fit call</a>
             <a href="/assets/files/alz-readiness-checklist.pdf" class="btn btn-secondary btn-lg">Download the readiness checklist</a>
         </div>
     </div>
@@ -63,8 +63,8 @@ faqs:
             </div>
             <div class="card card-service reveal">
                 <span class="icon-tile"><i class="fas fa-shield-halved" aria-hidden="true"></i></span>
-                <h3>A policy baseline that passes audit</h3>
-                <p>10–15 Azure Policies covering the gaps auditors always find: tagging, location, diagnostic settings, encryption, and SKU controls. Deployed as code, not clicks.</p>
+                <h3>A policy baseline your auditor can read</h3>
+                <p>10 to 15 Azure Policies covering tagging, location, diagnostic settings, encryption, and SKU controls. Deployed as code, not clicks.</p>
             </div>
             <div class="card card-service reveal">
                 <span class="icon-tile"><i class="fas fa-handshake" aria-hidden="true"></i></span>
@@ -143,7 +143,7 @@ faqs:
                     <li>Subscription model: Platform, Landing Zone, Sandbox, Decommissioned</li>
                     <li>Identity foundation: Entra ID baseline, PIM, break-glass accounts</li>
                     <li>Network foundation: hub-spoke or vWAN, private DNS, NSG baseline</li>
-                    <li>10–15 baseline Azure Policies (tagging, location, SKU, diagnostics, encryption)</li>
+                    <li>10 to 15 baseline Azure Policies (tagging, location, SKU, diagnostics, encryption)</li>
                     <li>Log Analytics workspace with diagnostic settings wired across scope</li>
                     <li>Cost controls: budgets, cost tags, alerts</li>
                     <li>Full delivery via Bicep in your GitHub or Azure DevOps repo</li>
@@ -157,7 +157,6 @@ faqs:
                     <li><strong>Defender for Cloud + Sentinel wiring</strong> - +A$15,000</li>
                     <li><strong>Copilot governance overlay</strong> (Purview + DLP) - +A$18,000; for the full platform, see <a href="/offers/modern-ai-enablement/">Modern AI Enablement</a></li>
                     <li><strong>Workload migration</strong> - separate engagement</li>
-                    <li><strong>IRAP assessment</strong> - partnered delivery, quoted separately</li>
                 </ul>
             </div>
         </div>
@@ -169,23 +168,23 @@ faqs:
 <section class="section">
     <div class="container">
         <p class="eyebrow">Proof</p>
-        <h2 class="mb-6">Platforms already delivered.</h2>
+        <h2 class="mb-6">Engagements from our principal's record.</h2>
         <div class="grid-4">
             <div class="card reveal">
                 <h3>State Health Department</h3>
-                <p>12-month tenant-wide security program. 100% Defender coverage. 24/7 Sentinel monitoring.</p>
+                <p>Security governance for cloud adoption. Automated clearance workflows cut security approval delays by 50%.</p>
             </div>
             <div class="card reveal">
-                <h3>State Government Agency</h3>
-                <p>Secure network foundation delivered in 10 weeks. 100% Bicep-managed policies.</p>
+                <h3>State Government</h3>
+                <p>Hub-and-spoke Azure network across two tenancies, with one firewall and one web application firewall in each.</p>
             </div>
             <div class="card reveal">
-                <h3>Global Mining Major</h3>
-                <p>112+ applications integrated post-acquisition. 70% reduction in tracking errors.</p>
+                <h3>Water Utility</h3>
+                <p>Azure landing zones taken into production through formal change control. A new workload now gets its landing zone from one request.</p>
             </div>
             <div class="card reveal">
-                <h3>Multi-Region Hospitality</h3>
-                <p>CAF landing zones across 3 regions. 15+ subscriptions governed. 100% IaC.</p>
+                <h3>Hospitality and Travel Operator</h3>
+                <p>Bicep framework for multi-region deployments, which cut manual provisioning time by 40%.</p>
             </div>
         </div>
     </div>
@@ -195,12 +194,12 @@ faqs:
 
 <section class="section">
     <div class="container">
-        <p class="eyebrow">Questions we get</p>
+        <p class="eyebrow">Common questions</p>
         <h2 class="mb-6">Objections, answered.</h2>
         <div class="grid-2">
             <div class="reveal">
                 <h3>Can it really be done in 3 weeks?</h3>
-                <p>Yes - because the design is opinionated and the IaC is already written. We're deploying a proven pattern to your tenant, not inventing one.</p>
+                <p>Yes, because the scope is fixed and the design is opinionated. You sign off the architecture in week 1, the landing zone deploys from Bicep in week 2, and week 3 is knowledge transfer and handover.</p>
             </div>
             <div class="reveal">
                 <h3>Will we be locked in?</h3>
@@ -212,7 +211,7 @@ faqs:
             </div>
             <div class="reveal">
                 <h3>Do you do compliance frameworks?</h3>
-                <p>The policy baseline maps to CIS and Essential 8 controls. Formal IRAP assessment is partnered delivery - quoted separately.</p>
+                <p>The policy baseline maps to CIS and Essential Eight controls, and you receive a policy catalogue your auditor can read.</p>
             </div>
             <div class="reveal">
                 <h3>What happens after handover?</h3>
@@ -232,7 +231,7 @@ faqs:
         <h2>Ready to have an Azure foundation that works?</h2>
         <p class="lede">Book a 30-minute fit call. We'll confirm scope and, if it's a good fit, you'll have a signed SOW within 48 hours.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book the fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book the fit call</a>
             <a href="/offers/fractional-governance-lead/" class="btn btn-secondary btn-lg">See the retainer option</a>
         </div>
     </div>

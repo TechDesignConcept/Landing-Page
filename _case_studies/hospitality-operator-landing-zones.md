@@ -1,31 +1,28 @@
 ---
-title: "Multi-region hospitality operator - Azure landing zones and network re-architecture"
-client: "Confidential - national hospitality group"
+title: "Hospitality and travel - Bicep framework, Azure cost review and team training"
+client: "Confidential - hospitality and travel operator"
 industry: "Hospitality & Travel"
-duration: "4 months"
+year: "2023"
+role: "Azure consultant"
 services:
- - Infrastructure Optimisation
  - DevOps & Automation
- - Security
-summary: "Rebuilt the Azure foundation for a national hospitality operator: Cloud Adoption Framework landing zones, Virtual WAN across multiple regions, and a full Bicep/CI-CD transformation that turned environment rebuilds from days into minutes."
-metrics:
- - "3|×|regions connected"
- - "15|+|subscriptions governed"
- - "100|%|IaC-managed"
+ - Infrastructure Optimisation
+summary: "Built a Bicep framework that cut manual provisioning time by 40%, reviewed Azure costs across the tenant, and trained the internal team to run it."
+description: "For a hospitality and travel operator, our principal built a Bicep framework that cut manual provisioning time by 40%, and trained the internal team to run it."
 ---
 
 ## Challenge
 
-A national hospitality operator with sites spread across multiple regions had outgrown its original Azure environment. Networking was a tangle of point-to-point peerings, governance was applied inconsistently across subscriptions, and every deployment was a click-through in the portal. Application teams couldn't move quickly, and the security team couldn't prove compliance.
+The operator was moving its multi-region Azure deployments to Infrastructure as Code, and its internal DevOps teams relied on outside consultants. The tenant also held redundant and inefficient storage, SQL, compute and networking resources.
 
 ## Approach
 
-We rebuilt the foundation from the ground up, aligned to the Azure Cloud Adoption Framework. New landing zones provided VNets, Key Vaults, and core shared services with governance baked in - Azure Policy for tagging, encryption, and cost control, Log Analytics for centralised ingestion, RBAC for least-privilege access.
+Our principal led the move to Infrastructure as Code with a fully automated Bicep framework for multi-region deployments. The framework enforced governance, security and cost controls.
 
-Networking was re-architected around Azure Virtual WAN, with BGP integration for Cisco Meraki appliances at site level and bulk vWAN peering simplifying a previously brittle multi-region routing mesh. Secure traffic management - Azure Firewall and Application Gateway with WAF - replaced ad-hoc controls.
+Azure costs were audited across the tenant with Resource Graph, Azure Advisor and custom scripts. The audit identified the redundant and inefficient resources and set out a two-stage plan to reduce spend.
 
-Everything was moved into Bicep modules and deployed through CI/CD pipelines. Function Apps and Web Apps were transitioned onto IaC as part of the same programme, and containerised workloads were migrated onto AKS with monitoring, scaling, and security configured consistently across environments.
+Our principal also trained the internal DevOps teams, and wrote the documentation and runbooks for them to run their own Infrastructure as Code.
 
 ## Outcome
 
-The operator now has a standardised, policy-enforced Azure estate that application teams can deploy into confidently. New-environment provisioning dropped from multi-day manual work to minutes via pipeline. The platform team kept ownership of the IaC modules at handover and has continued to extend them for new regions and workloads.
+The Bicep framework reduced deployment overhead, and the operator had a two-stage plan to reduce its Azure spend. The training, documentation and runbooks reduced the internal teams' reliance on outside consultants.

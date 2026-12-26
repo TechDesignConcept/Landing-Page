@@ -27,7 +27,7 @@ dist/
 .claude/
 .claude.json
 .claude.local.json
-docs/
+/docs/
 graphify-out/
 CLAUDE.md
 CLAUDE.local.md

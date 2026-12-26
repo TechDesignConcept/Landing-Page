@@ -2,7 +2,7 @@
 layout: post
 title: "Azure Well-Architected Framework: Building Cloud Solutions That Last"
 date: 2025-05-10
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/azure-waf-pillars.png"
 excerpt: "Learn how the Azure Well-Architected Framework helps you design and operate reliable, secure, and cost-effective cloud solutions."
@@ -114,14 +114,12 @@ Microsoft provides several tools to help with WAF adoption:
 
 The Azure Well-Architected Framework isn't just a checklist -it's a mindset for building cloud solutions that stand the test of time. By considering reliability, security, cost, operations, and performance from the outset, you can avoid costly rework and ensure your solutions deliver lasting business value.
 
-At Tech Design Concept, we conduct Well-Architected assessments and help organisations implement improvements across all five pillars. [Contact us](/contact/) to schedule a review of your Azure workloads.
-
----
-
-*This is the first in a series exploring each WAF pillar in detail. Stay tuned for deep-dives into reliability, security, and more.*
+At Tech Design Concept, we conduct Well-Architected assessments and help organisations implement improvements across all five pillars.
 
 ## Where to next
 
-- **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), Well-Architected reviews on retainer.
-- **The proof:** [State government: secure network foundation](/work/state-government-secure-network/).
-- **Related:** [Cloud Adoption Framework landing zones](/blog/cloud-adoption-framework-landing-zones/).
+- **The offer:** [Fractional Cloud Governance Lead](/offers/fractional-governance-lead/), senior Azure architecture judgment on retainer, in three tiers.
+- **The proof:** [State government - hub-and-spoke Azure network across two tenancies](/work/state-government-secure-network/).
+- **Related:** [Optimising costs in your Azure environment: 7 practical tips](/blog/optimizing-costs-in-your-azure-environment/).
+
+If you want to talk through a workload that needs a Well-Architected review, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

@@ -1,16 +1,16 @@
 ---
 layout: default
 title: Azure DevOps & IaC Consulting
-description: Platform engineering for Azure - Bicep and Terraform IaC, CI/CD pipelines, Azure Verified Modules, policy-as-code, and golden paths that make the governed way the easy way.
+description: Platform engineering for Azure with Bicep, Azure Verified Modules, policy-as-code, golden paths, and CI/CD pipelines in Azure DevOps and GitHub Actions.
 ---
 
 <section class="page-header">
     <div class="container">
         <p class="eyebrow">Services · DevOps &amp; Automation</p>
         <h1>If it isn't in the repo,<br>it isn't real.</h1>
-        <p class="lede">Platform engineering that turns your Azure estate into versioned, reviewable, deployable code: Bicep and Terraform, CI/CD with the right gates, and golden paths that make the governed way the path of least resistance.</p>
+        <p class="lede">Platform engineering that turns your Azure estate into versioned, reviewable, deployable code: Bicep modules, Azure DevOps or GitHub Actions pipelines with the right gates, and golden paths that make the governed way the path of least resistance.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book a fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book a fit call</a>
             <a href="/blog/bicep-best-practices-2025/" class="btn btn-secondary btn-lg">Read the Bicep guide</a>
         </div>
     </div>
@@ -41,7 +41,7 @@ description: Platform engineering for Azure - Bicep and Terraform IaC, CI/CD pip
             <div class="card card-service reveal">
                 <span class="icon-tile"><i class="fas fa-code-branch" aria-hidden="true"></i></span>
                 <h3>Infrastructure as Code</h3>
-                <p>Bicep module libraries, Azure Verified Modules adoption, Terraform where it fits, and the repository structure that keeps a growing estate navigable.</p>
+                <p>Bicep module libraries in a private registry, Azure Verified Modules adoption, and the repository structure that keeps a growing estate navigable.</p>
             </div>
             <div class="card card-service reveal">
                 <span class="icon-tile"><i class="fas fa-gears" aria-hidden="true"></i></span>
@@ -62,16 +62,16 @@ description: Platform engineering for Azure - Bicep and Terraform IaC, CI/CD pip
 <section class="section">
     <div class="container">
         <p class="eyebrow">Proof</p>
-        <h2 class="mb-6">Where the discipline shipped.</h2>
+        <h2 class="mb-6">Automation and identity work from our principal's record.</h2>
         <div class="grid-2">
             <a href="/work/hospitality-operator-landing-zones/" class="card reveal" style="text-decoration:none;color:inherit">
-                <h3>Multi-region hospitality: 100% IaC</h3>
-                <p>Three-region CAF landing zone estate delivered entirely as Bicep with CI/CD, 15+ subscriptions governed, run by the internal team since handover.</p>
+                <h3>Hospitality and travel - Bicep framework, Azure cost review and team training</h3>
+                <p>A fully automated Bicep framework for multi-region deployments cut manual provisioning time by 40%. The internal DevOps teams were trained to run their own Infrastructure as Code.</p>
                 <span class="btn-ghost">Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
             </a>
             <a href="/work/human-services-identity-automation/" class="card reveal" style="text-decoration:none;color:inherit">
-                <h3>Human services: identity automation</h3>
-                <p>Full joiner-mover-leaver automation delivered in six weeks; zero manual tickets since go-live.</p>
+                <h3>Human services NFP - identity assessment and Microsoft Entra roadmap</h3>
+                <p>An assessment of a legacy identity platform at end of life. The phased roadmap to Microsoft Entra recommended role-based access and automated user provisioning.</p>
                 <span class="btn-ghost">Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
             </a>
         </div>
@@ -85,7 +85,7 @@ description: Platform engineering for Azure - Bicep and Terraform IaC, CI/CD pip
         <h2>Make the governed way the easy way.</h2>
         <p class="lede">Platform engineering underpins the <a href="/offers/secure-landing-zone/">Secure Landing Zones offer</a> and scales through the <a href="/offers/fractional-governance-lead/">Fractional Cloud Governance Lead</a> retainer. Bespoke programmes run on <a href="/rate-card/">day rates</a>.</p>
         <div class="cluster">
-            <a href="/contact/" class="btn btn-lg">Book the fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-lg">Book the fit call</a>
             <a href="/services/" class="btn btn-secondary btn-lg">All services</a>
         </div>
     </div>

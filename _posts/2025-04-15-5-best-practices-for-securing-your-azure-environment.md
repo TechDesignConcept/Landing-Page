@@ -2,9 +2,9 @@
 layout: post
 title: "5 Best Practices for Securing Your Azure Environment"
 date: 2025-04-15
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
-image: "/assets/imgs/a55cd087-202e-482d-a8dd-2e5c4cd13b79.png"
+image: "/assets/imgs/a55cd087-202e-482d-a8dd-2e5c4cd13b79.jpg"
 excerpt: "Learn the essential security practices to protect your Azure cloud environment from evolving threats."
 tags: [azure, security, cloud, best-practices]
 ---
@@ -42,8 +42,8 @@ A well-designed network architecture can prevent lateral movement in case of a b
 You can't protect what you can't see. Comprehensive monitoring is essential for detecting and responding to security incidents.
 
 ### Key recommendations:
-- **Enable Azure Security Center** for unified security management and threat protection
-- **Configure Azure Sentinel** for advanced security information and event management
+- **Enable Microsoft Defender for Cloud** for unified security management and threat protection
+- **Configure Microsoft Sentinel** for advanced security information and event management
 - **Set up Activity Logs** to track operations on your Azure resources
 - **Implement Azure Monitor** for performance and diagnostic data
 - **Establish automated alerting** for suspicious activities
@@ -58,7 +58,7 @@ Data protection should be a top priority in your security strategy.
 - **Encrypt data at rest** using Azure Storage Service Encryption
 - **Encrypt data in transit** using TLS/SSL protocols
 - **Implement Azure Key Vault** for secure key management
-- **Use Azure Information Protection** for sensitive data classification
+- **Use Microsoft Purview Information Protection** for sensitive data classification
 - **Regularly backup critical data** and test restoration procedures
 
 Encryption ensures that even if unauthorised access occurs, the data remains protected and unreadable without the proper decryption keys.
@@ -80,14 +80,12 @@ By integrating security into your DevOps practices, you can address security con
 
 Securing your Azure environment requires a comprehensive approach that addresses identity, network, monitoring, data protection, and DevOps practices. By implementing these five best practices, you can significantly enhance the security posture of your Azure environment and protect your organisation's critical assets from evolving threats.
 
-At Tech Design Concept, we specialise in helping organisations implement robust security practices in their Azure environments. If you need assistance with securing your cloud infrastructure, [contact us](/contact/) to learn how we can help.
-
----
-
-*This article is part of our series on cloud security best practices. Stay tuned for more insights on protecting your cloud environment.*
+At Tech Design Concept, we specialise in helping organisations implement robust security practices in their Azure environments.
 
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a governed foundation with Defender and Sentinel wiring available as an add-on.
-- **The proof:** [State health: cloud security uplift](/work/state-health-cloud-security/).
-- **Related:** [Defender for Cloud: securing Azure workloads](/blog/defender-for-cloud-securing-azure-workloads/).
+- **The offer:** [Critical Exposure Assessment](/offers/critical-exposure-assessment/), authorised security testing of one target, with fixes for the top findings.
+- **The proof:** [Human services NFP - identity assessment and Microsoft Entra roadmap](/work/human-services-identity-automation/).
+- **Related:** [Microsoft Defender for Cloud: securing your Azure workloads](/blog/defender-for-cloud-securing-azure-workloads/).
+
+If you want to talk through how your Azure environment is secured, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

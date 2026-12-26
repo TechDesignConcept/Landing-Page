@@ -3,7 +3,6 @@
 name: PR build check
 on:
   pull_request:
-    branches: [main]
 
 permissions:
   contents: read
@@ -18,13 +17,15 @@ jobs:
         with:
           source: ./
           destination: ./_site
+          # Posts dated forward are built here, so a broken one fails before its date.
+          future: true
       - name: Check the built site
         run: |
           if grep -R -l 'techdesignconcept.com//' _site --include='*.html' --include='*.xml'; then
             echo "A built URL carries a double slash (check url and baseurl in _config.yml)."
             exit 1
           fi
-          test -f _site/.well-known/security.txt
+          if [ ! -f _site/.well-known/security.txt ]; then echo "security.txt is missing."; exit 1; fi
           for f in _site/.htaccess _site/assets/files/signature-personal.html _site/assets/files/signature-work.html; do
             if [ -e "$f" ]; then echo "$f should not be published."; exit 1; fi
           done
@@ -32,3 +33,41 @@ jobs:
             echo "Unconfirmed Modern AI Enablement pricing is in the built site."
             exit 1
           fi
+          studies=$(find _site/work -mindepth 2 -maxdepth 2 -name index.html | wc -l)
+          if [ "$studies" -lt 8 ]; then echo "$studies case study pages were built, not eight or more."; exit 1; fi
+          for slug in agricultural-authority-data-platform arts-institution-penetration-test-fixes global-mining-major-application-integration \
+            hospitality-operator-landing-zones human-services-identity-automation \
+            state-government-secure-network state-health-cloud-security; do
+            if [ ! -f "_site/work/$slug/index.html" ]; then echo "The case study page /work/$slug/ is missing."; exit 1; fi
+          done
+          offer=_site/offers/critical-exposure-assessment/index.html
+          if [ ! -f "$offer" ]; then echo "The page /offers/critical-exposure-assessment/ is missing."; exit 1; fi
+          if ! grep -q -F 'FAQPage' "$offer"; then echo "$offer lacks the FAQPage data."; exit 1; fi
+          if grep -q -F -e 'A$' -e 'priceCurrency' "$offer"; then echo "$offer carries a price."; exit 1; fi
+          if [ ! -f _site/profile/index.html ]; then echo "The page /profile/ is missing."; exit 1; fi
+          if [ ! -f _site/assets/docs/joshua-argy-consultant-profile.pdf ]; then echo "The profile PDF is missing."; exit 1; fi
+          if grep -R -l -i -F -e 'partnered delivery' -e 'assessor partner' _site --include='*.html'; then
+            echo "A withdrawn partner claim is in the built site."
+            exit 1
+          fi
+          attribution='Led by our principal before founding Tech Design Concept, while consulting with an Australian technology consultancy.'
+          # A second study with "contracted: company" needs its page allowed here too.
+          company=_site/work/water-utility-azure-platform/index.html
+          if [ ! -f "$company" ]; then echo "$company is missing."; exit 1; fi
+          for f in _site/work/*/index.html; do
+            if [ "$f" = "$company" ]; then
+              if grep -q -F "$attribution" "$f"; then echo "$f carries the attribution line."; exit 1; fi
+            elif ! grep -q -F "$attribution" "$f"; then
+              echo "$f lacks the attribution line."
+              exit 1
+            fi
+          done
+      # .well-known is a dot-directory, which the action leaves out by default.
+      - name: Upload the built site
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: _site
+          include-hidden-files: true
+          retention-days: 7

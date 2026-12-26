@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Services
-description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Framework and Well-Architected Framework. Landing zones, governance, security, FinOps, platform engineering, and AI enablement for Australian enterprise and government.
+description: Cloud and cyber consulting for Australian enterprise and government. Landing zones, governance, security testing, FinOps, platform engineering and AI.
 ---
 
 <nav class="services-nav" aria-label="Services on this page">
@@ -11,12 +11,12 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
         <li><a href="#secure-landing-zone">Secure Landing Zones</a></li>
         <li><a href="#well-architected-review">Well-Architected Review</a></li>
         <li><a href="#governance">Governance and PaC</a></li>
-        <li><a href="#security">Security and IRAP</a></li>
+        <li><a href="#security">Security and exposure assessment</a></li>
         <li><a href="#platform-engineering">Platform Engineering</a></li>
         <li><a href="#finops">FinOps</a></li>
         <li><a href="#modern-workplace">Modern Workplace and AVD</a></li>
         <li><a href="#ai-enablement">Modern AI Enablement</a></li>
-        <li><a href="#fractional-cloud-lead">Fractional Cloud Lead</a></li>
+        <li><a href="#fractional-cloud-lead">Fractional Cloud Governance Lead</a></li>
     </ol>
 </nav>
 
@@ -24,7 +24,7 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
     <div class="container">
         <p class="eyebrow">Services</p>
         <h1>Azure, done the Microsoft way.</h1>
-        <p class="lede">Every engagement is anchored in Microsoft's Cloud Adoption Framework (CAF) and the Azure Well-Architected Framework (WAF). You get the same reference architectures the big four deliver, without the big four overhead.</p>
+        <p class="lede">Our Azure platform work is anchored in Microsoft's Cloud Adoption Framework (CAF) and the Azure Well-Architected Framework (WAF). You get the same reference architectures the big four deliver, without the big four overhead. Our security work is authorised testing and fixes across cloud, on-premises and web applications.</p>
         <div class="cluster">
             <a href="/contact/" class="btn btn-lg">Scope an engagement</a>
             <a href="/rate-card/" class="btn btn-secondary btn-lg">See the rate card</a>
@@ -36,7 +36,7 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
     <div class="container">
         <p class="eyebrow">Framework alignment</p>
         <h2>Built on CAF and WAF.</h2>
-        <p class="lede">Two frameworks guide everything we ship. They are how Microsoft recommends Azure gets built, and they are the language your Microsoft account team already speaks.</p>
+        <p class="lede">Two frameworks guide every Azure platform we build. They are how Microsoft recommends Azure gets built, and they are the language your Microsoft account team already speaks.</p>
         <div class="grid-2">
             <div class="card reveal">
                 <h3><i class="fas fa-compass" aria-hidden="true"></i> Cloud Adoption Framework</h3>
@@ -90,14 +90,19 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
                 <p class="eyebrow">02 / CAF: Ready</p>
                 <h2>Secure Landing Zones (SLZ)</h2>
                 <p><a class="btn-ghost" href="/services/landing-zones/">Full landing zones detail <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-                <p class="lede">Our flagship offer. An enterprise grade Azure landing zone, built to CAF and ALZ reference architecture, delivered in 3 weeks for a fixed A$55k.</p>
-                <p>Hub and spoke or Virtual WAN, management groups, policy baseline, identity, connectivity, logging, and a Bicep (or Terraform) codebase deployed through GitHub Actions. Built on Azure Verified Modules so you inherit Microsoft's own quality bar.</p>
+                <p class="lede">Our flagship offer. A production-grade Azure landing zone, built to the Cloud Adoption Framework, delivered in 3 weeks for a fixed A$55k.</p>
+                <p>Management groups, subscriptions, identity, networking, logging, and cost controls, delivered as Bicep you own.</p>
                 <ul>
-                    <li><strong>Management group</strong> hierarchy and subscription vending</li>
-                    <li><strong>Policy as Code</strong> baseline, Essential 8 aligned</li>
-                    <li><strong>Hub networking</strong>, Firewall, Bastion, Private DNS</li>
-                    <li><strong>Identity</strong>, Entra ID, PIM, Conditional Access baseline</li>
-                    <li><strong>Observability</strong>, Log Analytics, Defender, Sentinel ready</li>
+                    <li>Cloud Adoption Framework-aligned management group hierarchy</li>
+                    <li>Subscription model: Platform, Landing Zone, Sandbox, Decommissioned</li>
+                    <li>Identity foundation: Entra ID baseline, PIM, break-glass accounts</li>
+                    <li>Network foundation: hub-spoke or vWAN, private DNS, NSG baseline</li>
+                    <li>10 to 15 baseline Azure Policies (tagging, location, SKU, diagnostics, encryption)</li>
+                    <li>Log Analytics workspace with diagnostic settings wired across scope</li>
+                    <li>Cost controls: budgets, cost tags, alerts</li>
+                    <li>Full delivery via Bicep in your GitHub or Azure DevOps repo</li>
+                    <li>90-minute knowledge transfer with your engineering team</li>
+                    <li>30-day post-handover email support</li>
                 </ul>
                 <p><strong>Typical shape:</strong> Fixed price A$55,000, 3 weeks. <a href="/offers/secure-landing-zone/">See the offer</a>.</p>
             </div>
@@ -142,7 +147,7 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
                 <p class="eyebrow">04 / CAF: Govern</p>
                 <h2>Governance and Policy as Code</h2>
                 <p class="lede">Guardrails that scale. Azure Policy, management groups, and tag governance delivered as code, reviewed in pull requests, and tested before they hit production.</p>
-                <p>We design a policy taxonomy aligned to Essential 8, CIS, and ISO 27001, implement it with Bicep or Terraform, and wire it into your pipelines. The result: predictable posture, no surprise drift, and audit ready evidence on day one.</p>
+                <p>We design a policy taxonomy aligned to the Essential Eight, CIS, and ISO 27001, implement it with Bicep, and wire it into your pipelines. The result: predictable posture, drift you can see, and a policy baseline your auditors can read.</p>
                 <ul>
                     <li><strong>Policy baseline</strong>, deny and audit, with exemptions workflow</li>
                     <li><strong>Management group</strong> design and vending</li>
@@ -162,17 +167,18 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
         <div class="grid-2">
             <div class="reveal">
                 <p class="eyebrow">05 / CAF: Secure</p>
-                <h2>Security, Sovereign and IRAP Readiness</h2>
+                <h2>Security</h2>
                 <p><a class="btn-ghost" href="/services/security/">Full security detail <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-                <p class="lede">Defence in depth designed around Microsoft's Secure methodology and the Australian Signals Directorate Essential 8.</p>
-                <p>We assess posture, close the gaps, and operationalise detection with Defender for Cloud and Sentinel. For regulated workloads we prepare the environment and documentation for IRAP assessment (PROTECTED) or ISM aligned delivery.</p>
+                <p class="lede">Defence in depth designed around Microsoft's Secure methodology and the Australian Signals Directorate Essential Eight.</p>
+                <p>We assess posture, close the gaps, and operationalise detection with Defender for Cloud and Sentinel. For regulated workloads we write the policy baseline as code your auditors can read.</p>
                 <ul>
                     <li><strong>Posture assessment</strong>, Secure Score and Defender baseline</li>
                     <li><strong>Identity hardening</strong>, Entra ID, PIM, Conditional Access, phishing resistant MFA</li>
                     <li><strong>Threat protection</strong>, Defender XDR, Sentinel SIEM and SOAR</li>
                     <li><strong>Data protection</strong>, Purview, Key Vault, customer managed keys</li>
-                    <li><strong>Essential 8</strong> and <strong>IRAP readiness</strong> uplift</li>
+                    <li><strong>Essential Eight</strong> uplift</li>
                 </ul>
+                <p><strong>Where to start:</strong> The Critical Exposure Assessment is authorised security testing of a cloud estate, an on-premises estate, or web applications and APIs, with fixes for the top findings. It is scoped and quoted after a fit call. <a href="/offers/critical-exposure-assessment/">See the offer</a>.</p>
             </div>
             <div class="reveal text-center">
                 <span class="icon-tile" style="width:120px;height:120px;font-size:3rem"><i class="fas fa-shield-halved" aria-hidden="true"></i></span>
@@ -193,10 +199,10 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
                 <p class="eyebrow">06 / WAF: Operational Excellence</p>
                 <h2>Platform Engineering and IaC</h2>
                 <p><a class="btn-ghost" href="/services/devops-automation/">Full platform engineering detail <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-                <p class="lede">Golden paths that make the secure option the easy option. Bicep or Terraform, Azure Verified Modules, and GitHub Actions pipelines that every team can ride.</p>
+                <p class="lede">Golden paths that make the secure option the easy option. Bicep, Azure Verified Modules, and pipelines in GitHub Actions or Azure DevOps that every team can ride.</p>
                 <p>We build the internal developer platform: reusable modules, opinionated templates, environment promotion, and automated compliance. Teams get production grade foundations on day one, instead of reinventing them per project.</p>
                 <ul>
-                    <li><strong>IaC codebase</strong>, Bicep or Terraform, AVM aligned</li>
+                    <li><strong>IaC codebase</strong>, Bicep, AVM aligned</li>
                     <li><strong>Module library</strong> and pattern catalogue</li>
                     <li><strong>CI/CD pipelines</strong>, GitHub Actions or Azure DevOps</li>
                     <li><strong>Environment promotion</strong> with What-If and Pester gates</li>
@@ -215,8 +221,8 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
             <div class="reveal">
                 <p class="eyebrow">07 / WAF: Cost Optimisation</p>
                 <h2>FinOps and Cost Optimisation</h2>
-                <p class="lede">Real savings, not spreadsheet theatre. We use the FinOps Foundation framework and Microsoft Cost Management to find waste, right size workloads, and put controls in place so spend stays honest.</p>
-                <p>Past engagements have recovered material savings on Azure estates through reservation and savings plan strategy, rightsizing, storage tiering, dev and test automation, and tagging hygiene. Includes an ongoing FinOps cadence if you want it to stick.</p>
+                <p class="lede">We use the FinOps Foundation framework and Microsoft Cost Management to find waste, right size workloads, and put controls in place so spend stays honest.</p>
+                <p>The work covers reservation and savings plan strategy, rightsizing, storage tiering, dev and test automation, and tagging hygiene, with an ongoing FinOps cadence if you want it to stick. Our principal's record: 30 to 50% cloud savings identified for clients.</p>
                 <ul>
                     <li><strong>Cost discovery</strong> and anomaly detection</li>
                     <li><strong>Reservation and savings plan</strong> strategy</li>
@@ -244,7 +250,7 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
                 <p class="eyebrow">08 / CAF: Adopt</p>
                 <h2>Modern Workplace and AVD</h2>
                 <p class="lede">Azure Virtual Desktop, Windows 365, Intune, and Entra designed as one platform so your people get fast, secure, device independent access.</p>
-                <p>Landing zone aligned AVD builds, FSLogix profiles, image factory pipelines, and Conditional Access baselines. For regulated estates we harden the whole stack against Essential 8 and ISM.</p>
+                <p>Landing zone aligned AVD builds, FSLogix profiles, image factory pipelines, and Conditional Access baselines. For regulated estates we harden the whole stack against the Essential Eight.</p>
                 <ul>
                     <li><strong>AVD landing zone</strong>, personal and pooled host pools</li>
                     <li><strong>Image factory</strong> via Azure Image Builder</li>
@@ -265,14 +271,14 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
             <div class="reveal">
                 <p class="eyebrow">09 / CAF: Adopt (AI)</p>
                 <h2>Modern AI Enablement</h2>
-                <p class="lede">A governed, multi vendor AI platform and the productivity layer that actually pays for itself.</p>
-                <p>We stand up Azure AI Foundry as your single governance surface for every model (Azure OpenAI, Claude, open weights) and every agent, then roll out GitHub Copilot and Claude Code to your engineers and Microsoft 365 Copilot to the rest of the business. You get sovereignty, auditability, and a measured ROI model that your CFO will actually sign off on, in 90 days.</p>
+                <p class="lede">A governed, multi vendor AI platform and the productivity layer on top of it.</p>
+                <p>We stand up Microsoft Foundry as your single governance surface for every model (Azure OpenAI, Claude, open weights) and every agent, then roll out GitHub Copilot and Claude Code to your engineers and Microsoft 365 Copilot to the rest of the business. You get sovereignty, auditability, and an ROI model built on your own measured baseline, in 90 days.</p>
                 <ul>
-                    <li><strong>Azure AI Foundry platform</strong>, Bicep deployed, Foundry Agent Service, MCP registry, private networking, Entra per agent identity</li>
+                    <li><strong>Microsoft Foundry platform</strong>, Bicep deployed, Foundry Agent Service, MCP registry, private networking, Entra per agent identity</li>
                     <li><strong>Multi model choice</strong>, Azure OpenAI, Claude (Anthropic) and open weight models through Foundry, one policy surface</li>
                     <li><strong>Developer velocity</strong>, GitHub Copilot agent mode and Claude Code for Enterprise, with spend caps, audit and a measured baseline</li>
                     <li><strong>Knowledge worker rollout</strong>, Microsoft 365 Copilot readiness (Purview, sensitivity labels) and use case clinics</li>
-                    <li><strong>Responsible AI and Essential 8</strong>, risk register, red teaming, prompt injection testing, Sentinel logging, AU Assurance Framework mapping</li>
+                    <li><strong>Responsible AI and Essential Eight</strong>, risk register, red teaming, prompt injection testing, Sentinel logging, AU Assurance Framework mapping</li>
                 </ul>
             </div>
             <div class="reveal text-center">
@@ -296,8 +302,8 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
                     <label for="roi-uplift" style="display:block;margin:1rem 0 0.25rem;font-weight:600">Productivity uplift you expect</label>
                     <select id="roi-uplift" style="width:100%;padding:0.6rem;background:#0d1117;border:1px solid #30363d;border-radius:6px;color:inherit;font:inherit">
                         <option value="0.10">Conservative (10%)</option>
-                        <option value="0.18" selected>Realistic (18%)</option>
-                        <option value="0.30">Measured high performer (30%)</option>
+                        <option value="0.18" selected>Moderate (18%)</option>
+                        <option value="0.30">Optimistic (30%)</option>
                     </select>
 
                     <label for="roi-kw" style="display:block;margin:1rem 0 0.25rem;font-weight:600">Knowledge workers on M365 Copilot</label>
@@ -342,16 +348,15 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
             </div>
             <div class="reveal">
                 <p class="eyebrow">10 / CAF: Manage</p>
-                <h2>Fractional Cloud Lead</h2>
-                <p class="lede">Principal level Azure leadership, on retainer, for organisations that need the authority without the headcount.</p>
-                <p>Architecture review, platform direction, vendor management, and executive cover. Typically booked as a fixed set of days per month, with clear outcomes and a shared backlog. Ideal for government programs and mid market firms that want senior Azure judgement on tap.</p>
+                <h2>Fractional Cloud Governance Lead</h2>
+                <p class="lede">Senior Azure architecture judgment, on retainer.</p>
+                <p>For the CTO or Head of Infrastructure at a mid-market firm who is the most senior cloud person in the business. The retainer comes in three tiers, which are judgment and advisory, not delivery. Every tier includes a monthly written summary and action log.</p>
                 <ul>
-                    <li><strong>Architecture authority</strong>, ADRs and design reviews</li>
-                    <li><strong>Vendor management</strong>, SI oversight and QA</li>
-                    <li><strong>Platform direction</strong>, roadmap and standards</li>
-                    <li><strong>Executive reporting</strong>, steerco and board level</li>
+                    <li><strong>Advisor, A$8,000 / month:</strong> 1 × 60-minute advisory call, async review of up to 2 ADRs and 1 architecture review session per month. Email access with a 48-hour SLA.</li>
+                    <li><strong>Partner, A$12,000 / month:</strong> 2 × 60-minute advisory calls and up to 2 architecture review sessions per month. Unlimited ADR review with same-day turnaround. Shared Slack or Teams channel. Quarterly 90-minute strategy session with the CTO.</li>
+                    <li><strong>Embedded, A$18,000 / month:</strong> 4 × 60-minute advisory calls per month and a weekly architecture review session. Unlimited ADR review with same-day turnaround. Shared Slack or Teams, business hours async. Quarterly 90-minute strategy session with the CTO and exec team. Attendance at up to 2 vendor meetings per month. Co-ownership of the cloud architecture roadmap.</li>
                 </ul>
-                <p><strong>Typical shape:</strong> Retainer, 4 to 8 days per month, quarterly review.</p>
+                <p><strong>Typical shape:</strong> Monthly retainer, 3-month minimum, then month-to-month. 30-day exit on either side after the minimum. <a href="/offers/fractional-governance-lead/#tiers">Compare the tiers</a>.</p>
             </div>
         </div>
     </div>
@@ -362,13 +367,13 @@ description: Premium Azure consulting anchored in Microsoft's Cloud Adoption Fra
 <section class="section">
     <div class="container">
         <p class="eyebrow">Proof</p>
-        <h2 class="mb-6">Where this has shipped.</h2>
-        <p class="lede">Selected engagements across Australian enterprise, government, and regulated sectors. Full case studies in <a href="/work/">our work</a>.</p>
+        <h2 class="mb-6">Engagements from our principal's record.</h2>
+        <p class="lede">Our principal did this work before founding Tech Design Concept. The full case studies are in <a href="/work/">the delivery record</a>.</p>
         <div class="grid-4">
-            <a href="/work/global-mining-major-application-integration/" class="card card-service reveal"><span class="icon-tile"><i class="fas fa-industry" aria-hidden="true"></i></span><h3>Mining and Resources</h3><p>112+ applications integrated into an ASX listed parent estate in 8 months, with a repeatable Bicep landing zone pattern.</p></a>
-            <a href="/work/state-health-cloud-security/" class="card card-service reveal"><span class="icon-tile"><i class="fas fa-hospital" aria-hidden="true"></i></span><h3>State Health</h3><p>Security and governance uplift across a regulated state health Azure estate, aligned to Essential 8 and ISM.</p></a>
-            <a href="/work/hospitality-operator-landing-zones/" class="card card-service reveal"><span class="icon-tile"><i class="fas fa-bed" aria-hidden="true"></i></span><h3>Hospitality and Leisure</h3><p>Landing zones and FinOps uplift for a national hospitality operator, recovering material Azure run rate.</p></a>
-            <a href="/work/human-services-identity-automation/" class="card card-service reveal"><span class="icon-tile"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i></span><h3>Human Services</h3><p>Identity management assessment and automation for an NFP delivering frontline disability care.</p></a>
+            <a href="/work/global-mining-major-application-integration/" class="card card-service reveal"><span class="icon-tile"><i class="fas fa-industry" aria-hidden="true"></i></span><h3>Mining and Resources</h3><p>112 IT applications migrated after an acquisition, within eight months, with no data loss and minimal service disruption.</p></a>
+            <a href="/work/state-health-cloud-security/" class="card card-service reveal"><span class="icon-tile"><i class="fas fa-hospital" aria-hidden="true"></i></span><h3>State Health</h3><p>Security governance for a department's cloud adoption. Automated clearance workflows cut security approval delays by 50%.</p></a>
+            <a href="/work/hospitality-operator-landing-zones/" class="card card-service reveal"><span class="icon-tile"><i class="fas fa-bed" aria-hidden="true"></i></span><h3>Hospitality and Travel</h3><p>A Bicep framework that cut manual provisioning time by 40%, an Azure cost review across the tenant, and training for the internal team.</p></a>
+            <a href="/work/human-services-identity-automation/" class="card card-service reveal"><span class="icon-tile"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i></span><h3>Human Services</h3><p>Assessment of an identity platform at end of life, with a phased roadmap to Microsoft Entra, for a national disability and healthcare provider.</p></a>
         </div>
     </div>
 </section>

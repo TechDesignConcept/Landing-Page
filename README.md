@@ -101,6 +101,10 @@ tags: [tag1, tag2]
 ---
 ```
 
+### Case Studies
+
+A case study is a Markdown file in `_case_studies`. Set `contracted: company` in its front matter only when the engagement was contracted through Tech Design Concept. Without that key the page says the work came before the company was founded.
+
 ### Pages
 
 To add a new page, create an `index.html` file in a new directory with the appropriate front matter:

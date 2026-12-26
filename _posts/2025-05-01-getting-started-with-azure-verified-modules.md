@@ -2,7 +2,7 @@
 layout: post
 title: "Getting Started with Azure Verified Modules: Accelerate Your Bicep Deployments"
 date: 2025-05-01
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/avm-bicep-modules.png"
 excerpt: "Discover how Azure Verified Modules (AVM) can dramatically accelerate your Infrastructure as Code journey with production-ready Bicep templates."
@@ -85,14 +85,12 @@ These modules align perfectly with the Cloud Adoption Framework, making enterpri
 
 Azure Verified Modules represent a significant step forward in Infrastructure as Code maturity. By leveraging these production-ready modules, you can focus on what matters -delivering business value -rather than reinventing deployment patterns.
 
-At Tech Design Concept, we help organisations adopt Infrastructure as Code practices using AVM and other modern tooling. If you're looking to accelerate your Azure deployments, [contact us](/contact/) to discuss how we can help.
-
----
-
-*Interested in learning more about Bicep and AVM? Follow our blog for upcoming deep-dives into specific module implementations.*
+At Tech Design Concept, we help organisations adopt Infrastructure as Code practices using AVM and other modern tooling.
 
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), delivered entirely as Bicep in your repo.
-- **The proof:** [Multi-region hospitality: landing zones](/work/hospitality-operator-landing-zones/).
-- **Related:** [Bicep best practices](/blog/bicep-best-practices-2025/).
+- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), a Cloud Adoption Framework-aligned foundation delivered as Bicep in your repo in 3 weeks, at a fixed price.
+- **The proof:** [Hospitality and travel - Bicep framework, Azure cost review and team training](/work/hospitality-operator-landing-zones/).
+- **Related:** [Bicep best practices in 2025: writing production-ready infrastructure code](/blog/bicep-best-practices-2025/).
+
+If you want to talk through using Azure Verified Modules in your own deployments, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Azure Landing Zone Consulting
-description: Azure Landing Zone consulting and implementation - Cloud Adoption Framework-aligned foundations, management group design, policy-as-code baselines, delivered as Bicep with full handover.
+description: Azure Landing Zone consulting and implementation. Cloud Adoption Framework-aligned foundations and policy-as-code baselines, delivered as Bicep and handed over.
 ---
 
 <section class="page-header">
@@ -11,7 +11,7 @@ description: Azure Landing Zone consulting and implementation - Cloud Adoption F
         <p class="lede">Landing zones are where governance, identity, networking, and cost control either get engineered properly or get retrofitted painfully. We build Cloud Adoption Framework-aligned foundations as code, and hand them over.</p>
         <div class="cluster">
             <a href="/offers/secure-landing-zone/" class="btn btn-lg">Fixed-price offer: 3 weeks</a>
-            <a href="/contact/" class="btn btn-secondary btn-lg">Book a fit call</a>
+            <a href="{{ site.booking_url | default: '/contact/' }}" class="btn btn-secondary btn-lg">Book a fit call</a>
         </div>
     </div>
 </section>
@@ -21,11 +21,11 @@ description: Azure Landing Zone consulting and implementation - Cloud Adoption F
         <div class="grid-2">
             <div class="reveal">
                 <p class="eyebrow">What good looks like</p>
-                <h2>Opinionated, proven, yours.</h2>
+                <h2>Opinionated, documented, yours.</h2>
             </div>
             <div class="reveal">
                 <p>A production-grade landing zone is not a portal accelerator run once and abandoned. It is a management group hierarchy that maps to how your organisation funds and classifies work, a subscription vending pattern so new workloads land governed, an identity baseline with PIM and break-glass done properly, hub-spoke or Virtual WAN networking with private DNS, and a policy baseline that auditors can read in a repository.</p>
-                <p>We deliver all of it as Bicep in your repo. The design is opinionated because the design space is well explored; the speed comes from proven patterns, not corner-cutting.</p>
+                <p>We deliver all of it as Bicep in your repo. The design is opinionated because the design space is well explored; the speed comes from a fixed scope and a settled design, not corner-cutting.</p>
             </div>
         </div>
     </div>
@@ -63,16 +63,16 @@ description: Azure Landing Zone consulting and implementation - Cloud Adoption F
 <section class="section">
     <div class="container">
         <p class="eyebrow">Proof</p>
-        <h2 class="mb-6">Landing zones we've shipped.</h2>
+        <h2 class="mb-6">Landing zone and network work our principal has led.</h2>
         <div class="grid-2">
-            <a href="/work/hospitality-operator-landing-zones/" class="card reveal" style="text-decoration:none;color:inherit">
-                <h3>Multi-region hospitality operator</h3>
-                <p>CAF landing zones across three regions with Virtual WAN, 15+ subscriptions governed, 100% Infrastructure as Code with CI/CD delivery.</p>
+            <a href="/work/water-utility-azure-platform/" class="card reveal" style="text-decoration:none;color:inherit">
+                <h3>Water utility - Azure landing zone architecture, standards and delivery</h3>
+                <p>Our principal wrote the target-state architecture and leads the delivery team. The landing zones went into production through formal change control, and a new workload now gets its landing zone from one request.</p>
                 <span class="btn-ghost">Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
             </a>
             <a href="/work/state-government-secure-network/" class="card reveal" style="text-decoration:none;color:inherit">
-                <h3>State government secure network</h3>
-                <p>Secure network foundation with Azure Firewall, WAF, and Front Door in 10 weeks; every policy Bicep-managed.</p>
+                <h3>State government - hub-and-spoke Azure network across two tenancies</h3>
+                <p>An over-segmented network was redesigned as a hub-and-spoke model. It went from four firewalls and six web application firewalls to one of each per tenancy, which reduced cost and simplified operations.</p>
                 <span class="btn-ghost">Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
             </a>
         </div>
@@ -83,7 +83,7 @@ description: Azure Landing Zone consulting and implementation - Cloud Adoption F
 <section class="cta-band">
     <div class="container">
         <p class="eyebrow">A$55,000 fixed · 3 weeks · full handover</p>
-        <h2>Most landing zones fit the fixed-price offer.</h2>
+        <h2>Start with the fixed-price offer.</h2>
         <p class="lede">The <a href="/offers/secure-landing-zone/">Secure Landing Zones offer</a> covers the standard build end to end. Unusual estates run on <a href="/rate-card/">day rates</a>; the fit call tells you which applies.</p>
         <div class="cluster">
             <a href="/offers/secure-landing-zone/" class="btn btn-lg">See the offer</a>

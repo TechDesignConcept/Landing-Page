@@ -2,7 +2,7 @@
 layout: post
 title: "Microsoft Defender for Cloud: Securing Your Azure Workloads"
 date: 2025-07-01
-last_modified_at: 2026-07-06
+last_modified_at: 2026-12-24
 author: "Joshua Argy"
 image: "/assets/imgs/defender-for-cloud.png"
 excerpt: "Explore how Microsoft Defender for Cloud provides comprehensive security posture management and threat protection for your Azure environment."
@@ -13,7 +13,7 @@ Security in the cloud is a shared responsibility, and Microsoft Defender for Clo
 
 ## What Defender for Cloud Provides
 
-Defender for Cloud offers two core capabilities:
+Defender for Cloud has three core components. This post covers two of them; the third, DevSecOps, manages code-level security.
 
 ### Cloud Security Posture Management (CSPM)
 - Security recommendations based on best practices
@@ -25,7 +25,6 @@ Defender for Cloud offers two core capabilities:
 - Threat detection for Azure resources
 - Vulnerability assessments
 - Just-in-time VM access
-- Adaptive application controls
 
 ## Understanding Secure Score
 
@@ -104,23 +103,19 @@ Reduce attack surface by closing management ports until needed:
 - Audit trail of all access requests
 - Integration with Azure Bastion
 
-### Adaptive Application Controls
-Whitelist applications that can run on VMs:
-- Machine learning identifies normal patterns
-- Alerts on unexpected executables
-- Helps prevent malware execution
-- Supports both Windows and Linux
+### Application Control
+Defender for Cloud's adaptive application controls were set for deprecation in August 2024. To control which applications run on Windows Server VMs, use App Control for Business (previously called Windows Defender Application Control).
 
 ### File Integrity Monitoring
 Track changes to critical system files:
-- Detect unauthorized modifications
+- Detect unauthorised modifications
 - Monitor configuration files
 - Track registry changes (Windows)
-- Integration with Change Tracking
+- Uses the Defender for Endpoint agent and agentless scanning (Defender for Servers Plan 2)
 
 ### Vulnerability Assessment
 Identify and remediate vulnerabilities:
-- Built-in Qualys scanner for VMs
+- Microsoft Defender Vulnerability Management scanning for VMs
 - Container image scanning
 - SQL vulnerability assessments
 - Prioritised remediation guidance
@@ -159,14 +154,12 @@ Automate remediation of security recommendations.
 
 Microsoft Defender for Cloud is essential for any organisation serious about Azure security. By leveraging its CSPM and CWP capabilities, you can maintain visibility into your security posture and protect workloads from evolving threats.
 
-At Tech Design Concept, we help organisations implement comprehensive security strategies using Defender for Cloud and other Azure security services. [Contact us](/contact/) to discuss your security requirements.
-
----
-
-*Want to dive deeper? Our upcoming post will cover integrating Defender for Cloud with Microsoft Sentinel for advanced threat detection.*
+At Tech Design Concept, we help organisations implement comprehensive security strategies using Defender for Cloud and other Azure security services.
 
 ## Where to next
 
-- **The offer:** [Secure Landing Zones](/offers/secure-landing-zone/), with Defender and Sentinel wiring as an add-on.
-- **The proof:** [State health: cloud security uplift](/work/state-health-cloud-security/).
-- **Related:** [Five practices for securing your Azure environment](/blog/5-best-practices-for-securing-your-azure-environment/).
+- **The offer:** [Critical Exposure Assessment](/offers/critical-exposure-assessment/), authorised security testing of one target, with fixes for the top findings.
+- **The proof:** [Arts and culture - penetration test fixes and faster public websites](/work/arts-institution-penetration-test-fixes/).
+- **Related:** [5 best practices for securing your Azure environment](/blog/5-best-practices-for-securing-your-azure-environment/).
+
+If you want to talk through your Defender for Cloud recommendations and what to fix first, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).

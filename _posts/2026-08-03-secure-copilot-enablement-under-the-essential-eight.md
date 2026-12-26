@@ -44,10 +44,12 @@ Monitoring closes the loop: Copilot interaction events flow into the unified aud
 
 The gap between licensed and governed is measured in months of unglamorous work, and it is exactly the work that gets skipped when the rollout is run as a licensing project. Skipping it does not avoid the cost; it defers the cost to an incident with a news cycle attached.
 
-This is the productivity half of our [Modern AI Enablement](/offers/modern-ai-enablement/) offer: M365 Copilot readiness (Purview, labels, SharePoint hygiene) alongside a governed AI platform, with an Essential Eight and AU AI Assurance Framework control map your CISO signs before anyone declares victory. The same governance-first pattern underpins the [state health security programme](/work/state-health-cloud-security/) we ran: visibility and guardrails first, capability second.
+This is the productivity half of our [Modern AI Enablement](/offers/modern-ai-enablement/) offer: M365 Copilot readiness (Purview, labels, SharePoint hygiene) alongside a governed AI platform, with an Essential Eight and AU AI Assurance Framework control map your CISO signs before anyone declares victory. Governance done well also speeds adoption up. Our principal led [security governance for a state health department's cloud adoption](/work/state-health-cloud-security/), where a structured approval framework and automated clearance workflows cut security approval delays by 50%.
 
 ## Where to next
 
-- **The offer:** [Modern AI Enablement](/offers/modern-ai-enablement/), a governed AI platform and measured Copilot rollout in 90 days.
-- **The proof:** [State health: cloud security uplift](/work/state-health-cloud-security/), governance-first delivery at scale.
-- **Related:** [What VSA6 means for APS Azure delivery](/blog/what-vsa6-means-for-aps-azure-delivery/).
+- **The offer:** [Modern AI Enablement](/offers/modern-ai-enablement/), a governed AI platform on Azure in 90 days, with M365 Copilot readiness.
+- **The proof:** [State health department - security governance for cloud adoption](/work/state-health-cloud-security/).
+- **Related:** [Essential Eight in Azure: a policy-as-code mapping](/blog/essential-eight-in-azure-policy-as-code-mapping/).
+
+If you want to talk through what to fix before you turn Copilot on, [book a 30-minute fit call]({{ site.booking_url | default: '/contact/' }}).
